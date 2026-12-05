@@ -1,0 +1,7 @@
+{
+  "source_ready": true,
+  "required": 16,
+  "errors": [],
+  "home": "/workspace/cache/koubo-full16",
+  "scope": "All pinned source snapshots. Not all runtimes/providers or visual output."
+}

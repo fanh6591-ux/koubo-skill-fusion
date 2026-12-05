@@ -1,0 +1,188 @@
+{
+  "schema": "koubo-director/2",
+  "fps": 30,
+  "duration_frames": 1500,
+  "required_families": [
+    "paper-cut",
+    "ink-drawing",
+    "character-action"
+  ],
+  "min_families": 5,
+  "shots": [
+    {
+      "focus": "客户关注点",
+      "visible_change": {
+        "before": "只看到B端的关注点",
+        "after": "对照看到C端的关注点"
+      },
+      "id": "compare",
+      "start_frame": 0,
+      "end_frame": 180,
+      "purpose": "突出B/C端关注点对比",
+      "source_quote": "对比可靠性和吸引力",
+      "scene": {
+        "family": "kinetic-type",
+        "frames": 180,
+        "title": "比较两个关注点",
+        "subtitle": "按你的原话改写",
+        "eyebrow": "通用示例 / 可替换内容",
+        "source_note": "示例内容，非真实效果或业绩承诺",
+        "items": [
+          {
+            "label": "关注点 A",
+            "text": "可靠性",
+            "at": 0.3
+          },
+          {
+            "label": "关注点 B",
+            "text": "吸引力",
+            "at": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "focus": "参与筛选的纸张",
+      "visible_change": {
+        "before": "许多未经筛选的资料",
+        "after": "重复资料被移出，保留十份资料"
+      },
+      "id": "paper",
+      "start_frame": 180,
+      "end_frame": 540,
+      "purpose": "用纸片动作解释筛选",
+      "source_quote": "一百份资料经过筛选，保留十份",
+      "scene": {
+        "family": "paper-cut",
+        "frames": 360,
+        "title": "从资料到有效信息",
+        "subtitle": "先收集，再筛选",
+        "eyebrow": "通用示例 / 可替换内容",
+        "source_note": "示例内容，非真实效果或业绩承诺",
+        "cues": {
+          "collect": 1,
+          "reject": 3,
+          "keep": 7
+        },
+        "labels": {
+          "input": "100 份",
+          "filter": "筛选",
+          "reject": "移除重复",
+          "output": "10 份",
+          "rule": "数量仅作模板演示"
+        }
+      }
+    },
+    {
+      "focus": "需求到流程的路径",
+      "visible_change": {
+        "before": "只有一个任务目标",
+        "after": "明确任务、拆解步骤和执行检查形成连通流程"
+      },
+      "id": "workflow",
+      "start_frame": 540,
+      "end_frame": 900,
+      "purpose": "画出行动顺序",
+      "source_quote": "先明确任务，再拆解步骤，最后执行",
+      "scene": {
+        "family": "ink-drawing",
+        "frames": 360,
+        "title": "让任务变成可执行的流程",
+        "subtitle": "一步一步画出关系",
+        "eyebrow": "通用示例 / 可替换内容",
+        "source_note": "示例内容，非真实效果或业绩承诺",
+        "nodes": [
+          {
+            "text": "明确任务",
+            "detail": "定义目标",
+            "at": 0
+          },
+          {
+            "text": "拆解步骤",
+            "detail": "确定顺序",
+            "at": 4
+          },
+          {
+            "text": "实际执行",
+            "detail": "检查结果",
+            "at": 8
+          }
+        ]
+      }
+    },
+    {
+      "focus": "同一个学习者",
+      "visible_change": {
+        "before": "拿到书但尚未练习",
+        "after": "走到桌前实际动笔"
+      },
+      "id": "practice",
+      "start_frame": 900,
+      "end_frame": 1260,
+      "purpose": "让角色通过实际动作理解练习",
+      "source_quote": "有手册不等于会操作，还需要练习",
+      "scene": {
+        "family": "character-action",
+        "frames": 360,
+        "title": "有手册，还要练习",
+        "subtitle": "从阅读走向行动",
+        "eyebrow": "通用示例 / 可替换内容",
+        "source_note": "示例内容，非真实效果或业绩承诺",
+        "cues": {
+          "book": 0,
+          "score": 2,
+          "practice": 7
+        },
+        "labels": {
+          "book": "手册",
+          "score": "会做？",
+          "qualifier": "有资料不等于掌握",
+          "receive": "读一本手册",
+          "practice": "开始练习"
+        }
+      }
+    },
+    {
+      "focus": "四个服务层次",
+      "visible_change": {
+        "before": "只显示资料层",
+        "after": "资料、工具、练习和实践四层逐步展开"
+      },
+      "id": "services",
+      "start_frame": 1260,
+      "end_frame": 1500,
+      "purpose": "分层表达学习内容",
+      "source_quote": "资料、工具、练习和实践形成学习层次",
+      "scene": {
+        "family": "spatial-layers",
+        "frames": 240,
+        "title": "把学习内容分层理解",
+        "subtitle": "不同层次，逐步展开",
+        "eyebrow": "通用示例 / 可替换内容",
+        "source_note": "示例内容，非真实效果或业绩承诺",
+        "items": [
+          {
+            "label": "资料",
+            "text": "理解基础",
+            "at": 0
+          },
+          {
+            "label": "工具",
+            "text": "辅助行动",
+            "at": 1.8
+          },
+          {
+            "label": "练习",
+            "text": "尝试应用",
+            "at": 3.6
+          },
+          {
+            "label": "实践",
+            "text": "真实问题",
+            "at": 5.5
+          }
+        ]
+      }
+    }
+  ]
+}

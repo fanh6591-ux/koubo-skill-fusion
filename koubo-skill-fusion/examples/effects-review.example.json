@@ -1,0 +1,26 @@
+{
+  "example_only": true,
+  "output_time_seconds": true,
+  "effects": [{
+    "start": 12.0,
+    "end": 24.0,
+    "source_quote": "替换为这段真实口播原话",
+    "purpose": "展示收集、筛选和保留依据",
+    "planned_style": "papercraft",
+    "actual_style": null,
+    "engine": "original-python-pillow",
+    "asset": "public/paper-filter.mp4",
+    "proof_frames": [],
+    "checks": {
+      "paper_texture": "pending",
+      "edge_shape": "pending",
+      "layer_shadow": "pending",
+      "independent_motion": "pending",
+      "on_twos": "pending",
+      "readable_text": "pending",
+      "meaning_matches_speech": "pending"
+    },
+    "fallback_reason": null,
+    "reviewed_by": null
+  }]
+}

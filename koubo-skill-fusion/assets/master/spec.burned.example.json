@@ -1,0 +1,46 @@
+{
+ "series": "一天拆解一个 AI 落地场景",
+ "topic": "预测性维护",
+ "input": {
+  "mode": "burned",
+  "src": { "file": "src.mp4", "w": 830, "h": 1080 },
+  "faceRect": [49, 399, 222, 292],
+  "captionRect": [70, 775, 690, 120],
+  "boardRect": [70, 66, 690, 322]
+ },
+ "duration": 303.03,
+ "chapters": [
+  { "at": 0, "title": "预测性维护是门什么生意", "sub": "ROI 高 · 优先级高 · 确定性高", "bg": "#f4efe6", "acc": "#c8443a" },
+  { "at": 28.0, "title": "停一次产线，代价有多大", "sub": "等待 · 排期 · 交付 · 空运", "bg": "#f6ebe2", "acc": "#c2410c" },
+  { "at": 54.26, "title": "先问 why not", "sub": "技术一关，市场一关", "bg": "#e9eef5", "acc": "#2563eb" },
+  { "at": 141.64, "title": "为什么现在能做", "sub": "数据多到人读不了", "bg": "#e7f0e8", "acc": "#15803d" },
+  { "at": 252.07, "title": "最后问 why you", "sub": "你能做吗？能成为你的利润品吗？", "bg": "#f2ece1", "acc": "#7c3aed" }
+ ],
+ "cards": [
+  { "type": "video", "at": 0, "until": 13.55, "file": "A.mp4" },
+  { "type": "video", "at": 13.55, "until": 28.0, "file": "B.mp4" },
+  { "type": "video", "at": 28.0, "until": 50.0, "file": "C.mp4" },
+  { "type": "video", "at": 54.26, "until": 85.05, "file": "E.mp4", "offset": 1.0, "cropBottom": 230 },
+  { "type": "video", "at": 85.05, "until": 100.57, "file": "F.mp4", "w": 1440, "h": 1080 },
+  { "type": "video", "at": 100.57, "until": 111.87, "file": "G.mp4" },
+  { "type": "video", "at": 111.87, "until": 141.64, "file": "H.mp4" },
+  { "type": "video", "at": 159.8, "until": 192.77, "file": "J.mp4" },
+  { "type": "video", "at": 192.77, "until": 235.78, "file": "K.mp4" },
+  { "type": "video", "at": 235.78, "until": 252.07, "file": "L.mp4" },
+  { "type": "video", "at": 252.07, "until": 266.48, "file": "M.mp4" },
+  { "type": "video", "at": 266.48, "until": 292.94, "file": "N.mp4" },
+
+  { "type": "quote", "pos": "top", "at": 23.6, "until": 28.0, "acc": "#c8443a", "org": "德勤 Deloitte Insights", "date": "2017-05", "zh": "非计划停机，每年让工业制造商损失约 500 亿美元", "en": "unplanned downtime costs industrial manufacturers an estimated $50 billion each year", "url": "deloitte.com/us/en/insights · Making maintenance smarter（Deuel 等）" },
+  { "type": "stamp", "pos": "top", "at": 52.2, "until": 54.26, "title": "成本逻辑：正 ✓", "acc": "#15803d" },
+  { "type": "quote", "pos": "top", "at": 101.6, "until": 106.4, "acc": "#2563eb", "org": "德勤 Deloitte Insights", "date": "2017-05", "zh": "以前：海量数据要巨额投入，只有最大的企业做得起", "en": "the massive investments in technology typically needed to handle the massive volumes of data required often limited deployment to only the largest organizations", "url": "deloitte.com/us/en/insights · Making maintenance smarter（Deuel 等）" },
+  { "type": "shot", "pos": "bottom", "at": 115.4, "until": 122.4, "src": "pages/pnnl-savings.png", "ratio": 0.4667, "acc": "#2563eb", "label": "美国能源部 FEMP / PNNL《O&M Best Practices: Maintenance Approaches》：比只做预防性维护节省 8%–12%（网页截图，黄色为原文）" },
+  { "type": "doubts", "at": 145.0, "until": 159.8, "title": "为什么现在大家都在做", "items": [ { "at": 145.0, "text": "已经很成熟" }, { "at": 148.6, "text": "利润品，利润率高" }, { "at": 152.3, "text": "各大厂商都在做" } ] },
+  { "type": "photo", "at": 160.6, "until": 164.8, "src": "img/conveyor.jpg", "title": "一条输送线", "credit": "Wikimedia Commons · CC0 · falco" },
+  { "type": "photo", "at": 164.8, "until": 170.6, "src": "img/assembly-line.jpg", "title": "总装线，动辄几百米", "credit": "Wikimedia · CC BY 3.0 · Tupungato（欧宝格利维采工厂）" },
+  { "type": "photo", "at": 170.8, "until": 176.4, "src": "img/nasa-wing-sensors.jpg", "title": "传感器贴满整个部件", "credit": "NASA Dryden · 公有领域（F/A-18 机翼振动测试）" },
+  { "type": "photo", "at": 176.6, "until": 183.4, "src": "img/axle-sensor.jpg", "title": "轴箱上的振动传感器", "credit": "Wikimedia · CC BY 4.0 · Ding 等（高铁轴箱）" },
+  { "type": "photo", "at": 184.2, "until": 192.6, "src": "img/bearing-skf.jpg", "title": "被盯着的那颗轴承", "credit": "Wikimedia · CC BY 4.0 · R. Henrik Nilsson（SKF 轴承）" },
+  { "type": "shot", "pos": "bottom", "at": 270.4, "until": 279.2, "src": "pages/pnnl-risks.png", "ratio": 0.5778, "acc": "#7c3aed", "label": "美国能源部 FEMP / PNNL：风险——诊断设备投入、员工培训投入、节省不容易被管理层看到" }
+ ],
+ "ending": { "at": 292.94, "title": "一天拆解一个 AI 落地场景", "chips": ["又懂商业", "又懂技术", "也懂落地"], "sources": "资料来源：德勤 Deloitte Insights 2017 · 美国能源部 FEMP / PNNL · Wikimedia Commons（图片署名见画面）" }
+}

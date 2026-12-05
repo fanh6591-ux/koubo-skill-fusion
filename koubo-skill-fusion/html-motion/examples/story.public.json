@@ -1,0 +1,68 @@
+{
+  "schema": "isaac-motion-story/1",
+  "id": "skill-install-paper",
+  "source": {
+    "kind": "text"
+  },
+  "article": {
+    "title": "把 Skill 装进 AI 工作台",
+    "sections": [
+      {
+        "id": "unpack",
+        "title": "先读懂一个包，再把它装进去",
+        "paragraphs": [
+          "一个完整的 Skill 包里，有工作说明，也可能有脚本和素材。让助手找到本地安装包，核对 SKILL.md 及其引用的资源，再写入工作台的技能目录。",
+          "纸包展开时，说明、脚本和资源一起出现：安装的不是一个文件名，而是一套能被调用的工作方法。"
+        ],
+        "scene_id": "paper-unpack"
+      },
+      {
+        "id": "transfer",
+        "title": "沿着上传路径，确认技能出现",
+        "paragraphs": [
+          "进入工作台的技能管理，上传完整 ZIP，核对识别出的名称与说明。完成后回到个人技能列表，确认新技能已启用。",
+          "如果提示结构错误，检查压缩层级和引用文件；不要为了通过上传随意删掉依赖。"
+        ],
+        "scene_id": "paper-transfer"
+      },
+      {
+        "id": "verify",
+        "title": "用一次真实任务，检查是否生效",
+        "paragraphs": [
+          "找到技能、选中技能，再给出材料、目标和交付要求。用输出结果验收：名称与版本是否正确，是否遵循规则，产物能否打开并使用。",
+          "“安装完成”只是开始。真实任务交付符合要求，这次安装才算跑通。"
+        ],
+        "scene_id": "paper-verify"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "paper-unpack",
+      "kind": "unpack",
+      "title": "拆开完整包 · 检查引用资源",
+      "duration_ms": 10500,
+      "labels": {
+        "description": "纸质安装包展开，SKILL.md、脚本和资源依次展开，最后出现检查通过标记。"
+      }
+    },
+    {
+      "id": "paper-transfer",
+      "kind": "transfer",
+      "title": "上传安装包 · 检查个人列表",
+      "duration_ms": 10500,
+      "labels": {
+        "description": "ZIP纸文件沿路径移入技能管理页，结构检查完成后出现在个人技能列表。"
+      }
+    },
+    {
+      "id": "paper-verify",
+      "kind": "verify",
+      "title": "调用一次 · 用交付结果验收",
+      "duration_ms": 10500,
+      "labels": {
+        "description": "真实任务纸移向结果清单，名称正确、遵循规则、产物可用三项依次打勾。"
+      }
+    }
+  ]
+}

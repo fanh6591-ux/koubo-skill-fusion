@@ -1,0 +1,4 @@
+import React from "react"; import {registerRoot,Composition,AbsoluteFill,useCurrentFrame,interpolate} from "remotion";
+import {DigitRoll} from "__NATIVE_SOURCE__/template/src/aifl/DigitRoll.tsx";
+const Scene=()=> <AbsoluteFill style={{background:"#f2eee6",alignItems:"center",justifyContent:"center",fontFamily:"Noto Sans CJK SC",color:"#142238"}}><div style={{fontSize:36}}>不是收藏数量，而是用起来</div><div style={{marginTop:36}}><DigitRoll value="30000" fontSize={100}/><span style={{fontSize:50}}>+</span></div><div style={{fontSize:24,marginTop:30}}>原话中的数量，不能凭空编造</div></AbsoluteFill>;
+registerRoot(()=> <Composition id="Koubo" component={Scene} durationInFrames={120} fps={30} width={960} height={540}/>);

@@ -1,0 +1,130 @@
+[
+  {
+    "engine": "seecode",
+    "artifact": "/root/koubo-full16/main-tests/seecode/flow.mp4",
+    "sha256": "26fb6fe352698444fa3e9194b7a83486d06028254d3bed7b949e834c10ceeb2c",
+    "duration": 5.2,
+    "frames": 156,
+    "size": [
+      720,
+      304
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/seecode-0.jpg",
+      "/root/koubo-full16/main-evidence/seecode-1.jpg",
+      "/root/koubo-full16/main-evidence/seecode-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "remotion-skills",
+    "artifact": "/root/koubo-full16/main-tests/remotion-skills/native.mp4",
+    "sha256": "76206c21667615b2a38df1ca9d2ce0c43a42d03e2e70688feea503da3741627d",
+    "duration": 4.0,
+    "frames": 120,
+    "size": [
+      960,
+      540
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/remotion-skills-0.jpg",
+      "/root/koubo-full16/main-evidence/remotion-skills-1.jpg",
+      "/root/koubo-full16/main-evidence/remotion-skills-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "shotcraft",
+    "artifact": "/root/koubo-full16/main-tests/shotcraft/native.mp4",
+    "sha256": "9c1b3a555a99b4fd77764b0830bf97da05dc9ed4178950015b6d6480fe36cc6d",
+    "duration": 4.0,
+    "frames": 120,
+    "size": [
+      960,
+      540
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/shotcraft-0.jpg",
+      "/root/koubo-full16/main-evidence/shotcraft-1.jpg",
+      "/root/koubo-full16/main-evidence/shotcraft-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "talkcraft",
+    "artifact": "/root/koubo-full16/main-tests/talkcraft/native.mp4",
+    "sha256": "a18796a06fe706e26f36d19eccea00ca3f258573a3d023138f6c4bca11951294",
+    "duration": 6.3,
+    "frames": 189,
+    "size": [
+      960,
+      540
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/talkcraft-0.jpg",
+      "/root/koubo-full16/main-evidence/talkcraft-1.jpg",
+      "/root/koubo-full16/main-evidence/talkcraft-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "anima-edu",
+    "artifact": "/root/koubo-full16/main-tests/anima-edu/native.mp4",
+    "sha256": "f8d94cc681314862865092a07733ea97bdf39a8649ac0c71d6d8da94ca31224a",
+    "duration": 4.166667,
+    "frames": 125,
+    "size": [
+      720,
+      480
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/anima-edu-0.jpg",
+      "/root/koubo-full16/main-evidence/anima-edu-1.jpg",
+      "/root/koubo-full16/main-evidence/anima-edu-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "hypit",
+    "artifact": "/root/koubo-full16/main-tests/hypit/native.mp4",
+    "sha256": "0762672e7853f6537fe5165c30d1a9f5840424b75877d81947536bae0c4bcd49",
+    "duration": 8.0,
+    "frames": 240,
+    "size": [
+      540,
+      960
+    ],
+    "fps": "30/1",
+    "full_decode": true,
+    "proof_frames": [
+      "/root/koubo-full16/main-evidence/hypit-0.jpg",
+      "/root/koubo-full16/main-evidence/hypit-1.jpg",
+      "/root/koubo-full16/main-evidence/hypit-2.jpg"
+    ],
+    "visual_review": "Main agent inspected actual first/mid/last contact frames; only sample layout and visible states, no continuous playback/listening verdict."
+  },
+  {
+    "engine": "anidoodle",
+    "sha256": "b3d67dec2581bfa1042216197e5e83c1c8dce022c2532a96039eb919aabdb9dc",
+    "frames": 120,
+    "duration": 4,
+    "route": "native scaffold + original scene via upstream canvas renderer",
+    "review": "middle frame inspected; earlier version five-family review kept separate"
+  },
+  {
+    "engine": "tinycharts",
+    "route": "native new/make",
+    "result": "native rule checks, interactive HTML and story-state PNG exports succeeded",
+    "video_verified": false
+  }
+]

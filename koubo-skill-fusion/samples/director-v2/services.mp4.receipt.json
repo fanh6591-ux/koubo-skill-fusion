@@ -1,0 +1,53 @@
+{
+  "engine": "anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "meta": {
+    "title": "把学习内容分层理解",
+    "W": 1000,
+    "H": 900,
+    "fps": 30,
+    "bpm": 60,
+    "durationFrames": 240,
+    "placeholders": [],
+    "hasAudio": false,
+    "shots": [
+      {
+        "id": "spatial-layers",
+        "start": 0,
+        "end": 240
+      }
+    ]
+  },
+  "sha256": "6a3b5cf54425c7ab19adcea0478444161469078540757c3ceda5ec02f770651b",
+  "proofs": [
+    {
+      "frame": 0,
+      "path": "/root/koubo-v2/benchmark/generic/services-frames/0.png",
+      "sha256": "e44ddcec2ed62f792ec8d9be2b0d50f181ba75554d4249a57443223088ea1b0a"
+    },
+    {
+      "frame": 48,
+      "path": "/root/koubo-v2/benchmark/generic/services-frames/48.png",
+      "sha256": "447ffaae18786109f50fcb0d50ebbb20efad12b344aabc0e46baa32bc0ca34af"
+    },
+    {
+      "frame": 120,
+      "path": "/root/koubo-v2/benchmark/generic/services-frames/120.png",
+      "sha256": "e1358c93f36dce200210e955b343e9f4d35bb2d8a758ba4dc423e3ef5ab8b198"
+    },
+    {
+      "frame": 192,
+      "path": "/root/koubo-v2/benchmark/generic/services-frames/192.png",
+      "sha256": "3ea5a1522fe2a695423675cb8da2d547e58454d630a61b59da35d8a76661ee08"
+    },
+    {
+      "frame": 239,
+      "path": "/root/koubo-v2/benchmark/generic/services-frames/239.png",
+      "sha256": "3ea5a1522fe2a695423675cb8da2d547e58454d630a61b59da35d8a76661ee08"
+    }
+  ],
+  "deterministic": true,
+  "unique_frame_hashes": 85,
+  "on_twos": null,
+  "visual_review": "pending"
+}

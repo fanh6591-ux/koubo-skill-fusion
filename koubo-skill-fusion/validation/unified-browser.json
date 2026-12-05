@@ -1,0 +1,46 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "width": 320,
+      "scene": "decision-map",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "width": 320,
+      "scene": "feedback-loop",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "width": 390,
+      "scene": "decision-map",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "width": 390,
+      "scene": "feedback-loop",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "width": 1440,
+      "scene": "decision-map",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "width": 1440,
+      "scene": "feedback-loop",
+      "loop": true,
+      "controls": 0
+    },
+    {
+      "narratedFinalHold": true
+    }
+  ],
+  "browser": "system Chromium; CloakBrowser attempted, license unavailable",
+  "externalRequests": 0
+}

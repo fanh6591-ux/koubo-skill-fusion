@@ -1,0 +1,22 @@
+[
+  {
+    "case": "valid reviewed output",
+    "pass": true
+  },
+  {
+    "case": "pending review blocks final",
+    "pass": true
+  },
+  {
+    "case": "changed proof invalidates review",
+    "pass": true
+  },
+  {
+    "case": "changed plan invalidates review",
+    "pass": true
+  },
+  {
+    "case": "restoration passes",
+    "pass": true
+  }
+]

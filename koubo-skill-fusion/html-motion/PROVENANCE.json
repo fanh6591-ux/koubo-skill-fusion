@@ -1,0 +1,94 @@
+{
+  "name": "isaac-html-motion",
+  "version": "0.2.0",
+  "identity": "Original DOM/SVG paper renderer plus source-understanding and guarded export bridge",
+  "not_bundled": [
+    "16 upstream repositories",
+    "Koubo source bundle",
+    "private source video/audio/frames",
+    "browser binaries",
+    "fonts",
+    "node_modules"
+  ],
+  "files": [
+    {
+      "file": "scripts/extract_video.py",
+      "origin": "isaac-video-tutorials 2.1 workspace-owned source",
+      "origin_sha256": "71b8adc261760655842e529e8487d589120b13b9f110faeb82d34e4f8744bcd2",
+      "modified": false
+    },
+    {
+      "file": "scripts/inspect_bundle.py",
+      "origin": "isaac-video-tutorials 2.1 workspace-owned source",
+      "origin_sha256": "e106046a42e63cf73afdfc5f41700d7485dcb15aae65ff2a8e3e0d8852d6f0f7",
+      "modified": false
+    },
+    {
+      "file": "templates/skill-understanding.md",
+      "origin": "isaac-video-tutorials 2.1 workspace-owned source",
+      "origin_sha256": "63ee4a8b522b790070d36bcd422ba3657796ec44da29a4113b4275a0c575caea",
+      "modified": false
+    },
+    {
+      "file": "references/source-skill-workflow.md",
+      "origin": "isaac-video-tutorials 2.1 workspace-owned source",
+      "origin_sha256": "d9fdf1ba629b5baf79dcff9fa1b993f283ad0f5aad003d29805ecdb884fbfa10",
+      "modified": true
+    },
+    {
+      "file": "references/video-to-html.md",
+      "origin": "isaac-video-tutorials 2.2 task source",
+      "origin_sha256": "0e8ccf69d7a2a6600b61f5d3916fed5ee27c637a55f9028ab2ab238b64742709",
+      "modified": true
+    },
+    {
+      "file": "references/site-contract.md",
+      "origin": "isaac-video-tutorials 2.2 task source",
+      "origin_sha256": "a37746337887b2062978f1b902813f3f5f63627224c0acd5d8c5f91ae587ffd2",
+      "modified": false
+    },
+    {
+      "file": "templates/video-analysis.md",
+      "origin": "isaac-video-tutorials 2.2 task source",
+      "origin_sha256": "38eda3058a599366b08bfbb8eb9125b2db152aaeb84b5e3609f04bfeeb25f77d",
+      "modified": true
+    },
+    {
+      "file": "runtime/render_scene.py",
+      "origin": "S4sCYW original DOM/SVG renderer, 2026-11-24",
+      "sha256": "0bf48b1074979da703abe707ec658ecf6cbde368e024eb788b7867621d31e099",
+      "modified": true
+    },
+    {
+      "file": "runtime/paper-motion.css",
+      "origin": "S4sCYW original DOM/SVG renderer, 2026-11-24",
+      "sha256": "7074c236dfa9aa8fc5677fa9e025878d2cc4e942c38ac43d308f1ee10bbe7717",
+      "modified": true
+    },
+    {
+      "file": "runtime/paper-motion.js",
+      "origin": "S4sCYW original DOM/SVG renderer, 2026-11-24",
+      "sha256": "1c23b0f4d1902da6f7018b1cd1604ecc6c8f349c5fe7948e3f4f91142a021091",
+      "modified": true,
+      "runtime_version": "1.2.0-koubo"
+    },
+    {
+      "file": "scripts/export_frames.mjs",
+      "origin": "isaac-html-motion0.2.0",
+      "modified": true,
+      "change": "Keep SVG-local styles during stage isolation; rewrite cloned SVG CSS selectors."
+    }
+  ],
+  "semantic_reuse": {
+    "source": "Koubo 3.0.1 assets/director/scene.ts flow()/paper()/blueprint()",
+    "method": "staged introduction, advancing connections, stable paper identity and focused state; independently implemented in SVG",
+    "new_kind": "feedback",
+    "upstream_engine_executed": false
+  },
+  "embedded_by": "koubo-skill-fusion4.0.0",
+  "embedded_changes": [
+    "native renderer plugin hook",
+    "narrated-video completed-pose hold",
+    "SVG-local styles and clone selector repair"
+  ]
+}

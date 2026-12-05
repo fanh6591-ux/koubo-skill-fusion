@@ -1,0 +1,13 @@
+{
+  "template": "paper-filter",
+  "title": "把信息变成有效判断",
+  "subtitle": "先收集，再筛选，最后留下依据",
+  "input_label": "多种线索",
+  "filter_label": "核对来源",
+  "reject_label": "无关噪声",
+  "output_label": "可靠依据",
+  "width": 720,
+  "height": 960,
+  "fps": 30,
+  "duration": 12
+}

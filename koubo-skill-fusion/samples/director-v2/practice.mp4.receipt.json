@@ -1,0 +1,53 @@
+{
+  "engine": "anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "meta": {
+    "title": "有手册，还要练习",
+    "W": 1000,
+    "H": 900,
+    "fps": 30,
+    "bpm": 60,
+    "durationFrames": 360,
+    "placeholders": [],
+    "hasAudio": false,
+    "shots": [
+      {
+        "id": "character-action",
+        "start": 0,
+        "end": 360
+      }
+    ]
+  },
+  "sha256": "9af07fd68f2c7ddecd318b15b2414d5506800771bfc5dc9beea846495142c929",
+  "proofs": [
+    {
+      "frame": 0,
+      "path": "/root/koubo-v2/benchmark/generic/practice-frames/0.png",
+      "sha256": "3d0a255b9783a110d291dba331404e91cd8c3def0ce37b209d3d77c9f6271f9f"
+    },
+    {
+      "frame": 72,
+      "path": "/root/koubo-v2/benchmark/generic/practice-frames/72.png",
+      "sha256": "2e1b0c1781b946bb806f0cc5eaa066348dcf2cb1be6896819c4c7f5405d85cd7"
+    },
+    {
+      "frame": 180,
+      "path": "/root/koubo-v2/benchmark/generic/practice-frames/180.png",
+      "sha256": "2e1b0c1781b946bb806f0cc5eaa066348dcf2cb1be6896819c4c7f5405d85cd7"
+    },
+    {
+      "frame": 288,
+      "path": "/root/koubo-v2/benchmark/generic/practice-frames/288.png",
+      "sha256": "9e176d5aab23177edb42fccd04100fd10e0c0fb018e0a4c43f191467455025db"
+    },
+    {
+      "frame": 359,
+      "path": "/root/koubo-v2/benchmark/generic/practice-frames/359.png",
+      "sha256": "eb77f82372a8fb79d75382bce2a7d6b134eb4c2a48e30836550a81a5386d8600"
+    }
+  ],
+  "deterministic": true,
+  "unique_frame_hashes": 179,
+  "on_twos": null,
+  "visual_review": "pending"
+}

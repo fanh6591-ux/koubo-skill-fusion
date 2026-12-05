@@ -1,0 +1,174 @@
+{
+  "schema": "koubo-upstreams/3",
+  "version": "4.0.1",
+  "required_count": 16,
+  "excluded": [
+    "capwise",
+    "chatcut",
+    "qiaomu-design"
+  ],
+  "selection": "Pinned complete GitHub snapshots; history excluded; dependencies prepared per selected engine.",
+  "engines": [
+    {
+      "id": "anidoodle",
+      "repository": "https://github.com/alexgreensh/anidoodle",
+      "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+      "kind": "local-renderer",
+      "entry": "skills/anidoodle/engine/tools/render.mjs",
+      "license_summary": "Apache-2.0 + NOTICE",
+      "purpose": "Canvas Film/Shot → browser frame adapter → FFmpeg；真实渲染工具",
+      "limitations": "不等于kid renderer；每个镜头仍需作者代码/素材与可见效果审核"
+    },
+    {
+      "id": "remotion-skills",
+      "repository": "https://github.com/remotion-dev/skills",
+      "commit": "6f55706d1069e512430582ad86e4e57dc07afe1b",
+      "kind": "guidance-plus-separate-runtime",
+      "entry": "skills/remotion-render/SKILL.md",
+      "license_summary": "skills快照未发现LICENSE；实际runtime为Remotion商业/免费双层许可",
+      "purpose": "技能指导与模板，实际执行依赖独立Remotion npm runtime",
+      "limitations": "旧主合成4.0.519实跑，不证明skills pin全能力；不能把npx skills add当render安装"
+    },
+    {
+      "id": "seecode",
+      "repository": "https://github.com/Aryanutkarsh/SeeCode",
+      "commit": "9967db28e86e0e212d4ddf5a60f90fe62f3436c0",
+      "kind": "local-renderer",
+      "entry": "skills/seecode/scripts/seecode.mjs",
+      "license_summary": "MIT；另有THIRD_PARTY_LICENSES.md",
+      "purpose": "JSON→动画HTML，CLI可导出PNG/GIF/MP4",
+      "limitations": "HTML生成与MP4导出分开验收；SC只是旧包shell函数"
+    },
+    {
+      "id": "anatomy",
+      "repository": "https://github.com/wheresryan22/anatomy",
+      "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "kind": "local-visual-toolkit",
+      "entry": "scripts/capture.mjs",
+      "license_summary": "MIT",
+      "purpose": "等轴测SVG/交互几何工具和截图审计，可构建HTML",
+      "limitations": "capture输出截图；口播MP4需额外时间驱动/捕获适配，不是内置任意视频编译器"
+    },
+    {
+      "id": "anima-edu",
+      "repository": "https://github.com/RedWilly/Anima",
+      "commit": "0fc377b5467114cbf65654a85f0b64d7ac96ec23",
+      "kind": "local-renderer",
+      "entry": "src/app/cli/index.ts",
+      "license_summary": "MIT",
+      "purpose": "TypeScript Scene/Canvas动画库与真实CLI",
+      "limitations": "原安装npm0.1.27与repo pin需分别锁定integrity；不是同名生物医学Anima"
+    },
+    {
+      "id": "machine",
+      "repository": "https://github.com/AirsupHQ/machine-skill",
+      "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+      "kind": "local-renderer",
+      "entry": "scripts/record.mjs",
+      "license_summary": "MIT",
+      "purpose": "Three.js Lab + 逐帧film recorder，真实机械模型/可控影片",
+      "limitations": "不是物理求解AI；每个机器方程/单位要编写与核对；seek仅向前步进"
+    },
+    {
+      "id": "teardown",
+      "repository": "https://github.com/elvarofficial/teardown",
+      "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+      "kind": "local-renderer",
+      "entry": "sims/capture.mjs",
+      "license_summary": "MIT",
+      "purpose": "Three.js simulator kit/build/capture实际工具",
+      "limitations": "几何/叙事需作者实现；平台GPU参数和目标分辨率需实测"
+    },
+    {
+      "id": "tinycharts",
+      "repository": "https://github.com/tunglt1810/tinycharts",
+      "commit": "d235714ffed06f1f09edccd527f725f901180371",
+      "kind": "local-visual-toolkit",
+      "entry": "tinycharts/build/new.mjs",
+      "license_summary": "PolyForm-Noncommercial-1.0.0",
+      "purpose": "有Bun/JS图表构建与HTML/导出工具，非纯提示词",
+      "limitations": "不能默认加入商业成品或售卖包执行链；HTML/PNG/MP4验证不可互代"
+    },
+    {
+      "id": "shotcraft",
+      "repository": "https://github.com/Vincentwei1021/video-shotcraft",
+      "commit": "075b548c2405a07b77129eb448b0b504fc60dea3",
+      "kind": "remotion-toolkit",
+      "entry": "workbench/scripts/render-demos.mjs",
+      "license_summary": "Apache-2.0",
+      "purpose": "Remotion镜头组件/数学辅助/模板+workbench工具",
+      "limitations": "有真实代码但不是一条topic输入的通用渲染服务；素材版权与Remotion许可另计"
+    },
+    {
+      "id": "talkcraft",
+      "repository": "https://github.com/Vincentwei1021/video-talkcraft",
+      "commit": "75e266f6a9f2bfd3387f836962cfcd48efde317f",
+      "kind": "remotion-toolkit",
+      "entry": "scripts/render_shots.mjs",
+      "license_summary": "PolyForm-Noncommercial-1.0.0 + 作者商业授权要求",
+      "purpose": "Remotion口播镜头模板、render_shots/QA脚本",
+      "limitations": "商业自动默认安装/使用不可标free；不能把借鉴视觉语言的原创卡片算原生接入"
+    },
+    {
+      "id": "vox-director",
+      "repository": "https://github.com/Alisa0808/vox-director",
+      "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "kind": "hybrid-provider-and-local-renderer",
+      "entry": "scripts/motion.py",
+      "license_summary": "MIT",
+      "purpose": "完整默认生成链Atlas Cloud；本地motion/kenburns/mg_scrapbook真实代码但有样例硬编码",
+      "limitations": "本地render原型不是任意主题自动化；motion.py CLI忽略W/H/fps/seconds尾参；mg ending写死足球文案和5卡布局"
+    },
+    {
+      "id": "kid-papercraft",
+      "repository": "https://github.com/kaomei/kid-papercraft",
+      "commit": "cacaa13384bf627c1076e74c960b3dbbf30d9e5c",
+      "kind": "prompt-template-only",
+      "entry": "skills/kid-papercraft/SKILL.md",
+      "license_summary": "MIT文档；第三方角色和示例资产权利单独判断",
+      "purpose": "13个仓库文件仅Markdown/LICENSE/展示媒体；无可执行renderer",
+      "limitations": "没有可验证render CLI或job schema；自制paper renderer必须记录为原创实现，非kid跑通"
+    },
+    {
+      "id": "stickman",
+      "repository": "https://github.com/kaomei/stickman-video-director",
+      "commit": "f59453689af24255aa5989151fc9ab83f4d6357c",
+      "kind": "hybrid-provider-and-local-renderer",
+      "entry": "skills/directing-stickman-videos/scripts/autopilot.mjs",
+      "license_summary": "MIT代码；字体/音乐/图片按资产来源单独许可",
+      "purpose": "A为视频模型导演/浏览器生成；B1–B4本地Canvas+FFmpeg，B5/B6专门路线",
+      "limitations": "真实B不是简单圆头线条替代；先sample与当前哈希review，不能伪造approve或把B6用B1模板替代"
+    },
+    {
+      "id": "sweety",
+      "repository": "https://github.com/threerocks/sweety-handdraw-video",
+      "commit": "0d0187c93db8fab0cc772d39da6c4ab8d845646c",
+      "kind": "local-renderer-with-asset-services",
+      "entry": "skills/sweety-handdraw-video/scripts/handdraw_video.py",
+      "license_summary": "MIT根许可；附带依赖/字体/声音需逐项保留声明",
+      "purpose": "真实Python手绘build/render/verify/finalize；原声切片可用",
+      "limitations": "runtime_fixture是预览绕过，不可宣称final通过；盖板/结尾时长要在主时间线中明确"
+    },
+    {
+      "id": "simon-skills",
+      "repository": "https://github.com/trustfuture/simon-skills",
+      "commit": "cc2b45da836db0fa78b77357f96faafcaad19c16",
+      "kind": "hybrid-renderer-and-guidance",
+      "entry": "skills/whiteboard-video/bin/wb",
+      "license_summary": "MIT代码；第三方资产各自许可",
+      "purpose": "whiteboard wb是shell入口，后面有实际Excalidraw/Playwright渲染JS；video-common/调查选题是指导",
+      "limitations": "不能因wb是shell就说无renderer；也不能把本地CLI文案理解为无外部服务"
+    },
+    {
+      "id": "hypit",
+      "repository": "https://github.com/hypit-ai/hypit",
+      "commit": "9a6f688c39829857d50dc596fa1218565585a9da",
+      "kind": "local-pipeline-with-optional-providers",
+      "entry": "bin/hypit.mjs",
+      "license_summary": "自定义修改Apache：SaaS/商业再分发/品牌限制",
+      "purpose": "实际SVML/SVRUN编译执行系统，含浏览器/代码渲染和可选模型provider",
+      "limitations": "不是只拉片方法；原包只借分析方法，没装执行链；无已验证剪映导出证据"
+    }
+  ],
+  "pins_inherited_from": "3.0.1"
+}

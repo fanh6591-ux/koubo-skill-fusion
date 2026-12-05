@@ -1,0 +1,561 @@
+{
+  "schema": "koubo-native-entries/3",
+  "engines": {
+    "anidoodle": {
+      "setup": [
+        {
+          "cwd": "skills/anidoodle/engine",
+          "argv": [
+            "npm",
+            "ci",
+            "--omit=optional",
+            "--no-audit",
+            "--no-fund"
+          ]
+        }
+      ],
+      "entries": {
+        "scaffold": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/skills/anidoodle/engine/tools/scaffold.mjs"
+          ]
+        },
+        "render": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/skills/anidoodle/engine/tools/render.mjs"
+          ]
+        },
+        "still": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/skills/anidoodle/engine/tools/still.mjs"
+          ]
+        },
+        "html": {
+          "argv": [
+            "node",
+            "{work}/skills/anidoodle/engine/tools/build-page.mjs"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/skills/anidoodle/engine/node_modules"
+      ]
+    },
+    "remotion-skills": {
+      "setup": [
+        {
+          "cwd": "runtime",
+          "argv": [
+            "npm",
+            "install",
+            "--no-audit",
+            "--no-fund",
+            "--save-exact",
+            "@remotion/cli@4.0.519",
+            "remotion@4.0.519",
+            "react@19.2.8",
+            "react-dom@19.2.8"
+          ],
+          "init_package": true
+        }
+      ],
+      "entries": {
+        "main": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/runtime/node_modules/@remotion/cli/remotion-cli.js"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/runtime/node_modules/@remotion/cli"
+      ]
+    },
+    "seecode": {
+      "setup": [],
+      "entries": {
+        "main": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/skills/seecode/scripts/seecode.mjs"
+          ]
+        }
+      }
+    },
+    "anatomy": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/prepare.py",
+            "--sources",
+            "{home}/full16/sources",
+            "--runtime",
+            "{home}/full16/spatial-runtime"
+          ]
+        }
+      ],
+      "entries": {
+        "capture": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/scripts/capture.mjs"
+          ]
+        },
+        "native": {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/native_record.py",
+            "anatomy",
+            "--source",
+            "{home}/full16/spatial-runtime/anatomy"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/spatial-runtime/anatomy/kit/iso-kit.mjs"
+      ]
+    },
+    "anima-edu": {
+      "setup": [
+        {
+          "cwd": ".",
+          "argv": [
+            "npm",
+            "install",
+            "--no-audit",
+            "--no-fund"
+          ]
+        },
+        {
+          "argv": [
+            "npm",
+            "run",
+            "build"
+          ]
+        }
+      ],
+      "entries": {
+        "main": {
+          "cwd": ".",
+          "argv": [
+            "{bun}",
+            "{work}/dist/cli/index.js"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/dist/index.js"
+      ]
+    },
+    "machine": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/prepare.py",
+            "--sources",
+            "{home}/full16/sources",
+            "--runtime",
+            "{home}/full16/spatial-runtime"
+          ]
+        }
+      ],
+      "entries": {
+        "inline": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/scripts/inline.mjs"
+          ]
+        },
+        "record": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/scripts/record.mjs"
+          ]
+        },
+        "shot": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/scripts/shot.mjs"
+          ]
+        },
+        "native": {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/native_record.py",
+            "machine",
+            "--source",
+            "{home}/full16/spatial-runtime/machine"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/spatial-runtime/machine/node_modules"
+      ]
+    },
+    "teardown": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/prepare.py",
+            "--sources",
+            "{home}/full16/sources",
+            "--runtime",
+            "{home}/full16/spatial-runtime"
+          ]
+        }
+      ],
+      "entries": {
+        "build": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/sims/build.mjs"
+          ]
+        },
+        "capture": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/sims/capture.mjs"
+          ]
+        },
+        "native": {
+          "argv": [
+            "python3",
+            "{package}/adapters/spatial/native_record.py",
+            "teardown",
+            "--source",
+            "{home}/full16/spatial-runtime/teardown"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/spatial-runtime/teardown/node_modules"
+      ]
+    },
+    "tinycharts": {
+      "setup": [
+        {
+          "argv": [
+            "{bun}",
+            "install"
+          ]
+        }
+      ],
+      "entries": {
+        "new": {
+          "cwd": ".",
+          "argv": [
+            "{bun}",
+            "{work}/tinycharts/build/new.mjs"
+          ]
+        },
+        "make": {
+          "cwd": ".",
+          "argv": [
+            "{bun}",
+            "{work}/tinycharts/build/make.mjs"
+          ]
+        },
+        "export": {
+          "argv": [
+            "{bun}",
+            "{work}/tinycharts/build/export.mjs"
+          ]
+        },
+        "gif": {
+          "argv": [
+            "{bun}",
+            "{work}/tinycharts/build/gif.mjs"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/node_modules"
+      ]
+    },
+    "shotcraft": {
+      "setup": [
+        {
+          "cwd": "workbench",
+          "argv": [
+            "npm",
+            "install",
+            "--no-audit",
+            "--no-fund"
+          ]
+        }
+      ],
+      "entries": {
+        "render-demos": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/workbench/scripts/render-demos.mjs"
+          ]
+        },
+        "remotion": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/workbench/node_modules/@remotion/cli/remotion-cli.js"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/workbench/node_modules"
+      ]
+    },
+    "talkcraft": {
+      "setup": [
+        {
+          "cwd": "runtime",
+          "argv": [
+            "npm",
+            "install",
+            "--no-audit",
+            "--no-fund"
+          ]
+        }
+      ],
+      "entries": {
+        "render-shots": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/scripts/render_shots.mjs"
+          ]
+        },
+        "remotion": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{work}/runtime/node_modules/@remotion/cli/remotion-cli.js"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/runtime/node_modules"
+      ]
+    },
+    "vox-director": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/story/setup_engine.py",
+            "--engine",
+            "vox-director",
+            "--source",
+            "{home}/full16/sources/vox-director",
+            "--runtime",
+            "{home}/full16/story-runtime/vox-director"
+          ]
+        }
+      ],
+      "entries": {
+        "keyframes": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/vox-director/source/scripts/keyframes.py"
+          ]
+        },
+        "clips": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/vox-director/source/scripts/clips.py"
+          ]
+        },
+        "audio": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/vox-director/source/scripts/audio.py"
+          ]
+        },
+        "assemble": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/vox-director/source/scripts/assemble.py"
+          ]
+        },
+        "extract_elements": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/vox-director/source/scripts/extract_elements.py"
+          ]
+        },
+        "native": {
+          "argv": [
+            "{home}/full16/story-runtime/vox-director/venv/bin/python",
+            "{package}/adapters/story/vox_local.py",
+            "--source",
+            "{home}/full16/story-runtime/vox-director/source"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/story-runtime/vox-director/setup.json",
+        "{home}/full16/story-runtime/vox-director/venv/bin/python"
+      ]
+    },
+    "kid-papercraft": {
+      "setup": [],
+      "entries": {
+        "prompt": {
+          "argv": [
+            "python3",
+            "{package}/scripts/kid_prompt.py"
+          ]
+        }
+      },
+      "mode": "prompt-module"
+    },
+    "stickman": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/story/setup_engine.py",
+            "--engine",
+            "stickman",
+            "--source",
+            "{home}/full16/sources/stickman",
+            "--runtime",
+            "{home}/full16/story-runtime/stickman"
+          ]
+        }
+      ],
+      "entries": {
+        "main": {
+          "cwd": ".",
+          "argv": [
+            "node",
+            "{home}/full16/story-runtime/stickman/source/skills/directing-stickman-videos/scripts/autopilot.mjs"
+          ]
+        },
+        "native": {
+          "argv": [
+            "node",
+            "{package}/adapters/story/stickman_native.mjs",
+            "--source",
+            "{home}/full16/story-runtime/stickman/source"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/story-runtime/stickman/setup.json",
+        "{home}/full16/story-runtime/stickman/venv/bin/python"
+      ]
+    },
+    "sweety": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/story/setup_engine.py",
+            "--engine",
+            "sweety",
+            "--source",
+            "{home}/full16/sources/sweety",
+            "--runtime",
+            "{home}/full16/story-runtime/sweety"
+          ]
+        }
+      ],
+      "entries": {
+        "main": {
+          "argv": [
+            "python3",
+            "{home}/full16/story-runtime/sweety/source/skills/sweety-handdraw-video/scripts/handdraw_video.py"
+          ]
+        },
+        "native": {
+          "argv": [
+            "{home}/full16/story-runtime/sweety/venv/bin/python",
+            "{package}/adapters/story/sweety_native.py",
+            "--source",
+            "{home}/full16/story-runtime/sweety/source"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/story-runtime/sweety/setup.json",
+        "{home}/full16/story-runtime/sweety/venv/bin/python"
+      ]
+    },
+    "simon-skills": {
+      "setup": [
+        {
+          "argv": [
+            "python3",
+            "{package}/adapters/story/setup_engine.py",
+            "--engine",
+            "simon-skills",
+            "--source",
+            "{home}/full16/sources/simon-skills",
+            "--runtime",
+            "{home}/full16/story-runtime/simon-skills"
+          ]
+        }
+      ],
+      "entries": {
+        "main": {
+          "argv": [
+            "bash",
+            "{home}/full16/story-runtime/simon-skills/source/skills/whiteboard-video/bin/wb"
+          ]
+        },
+        "native": {
+          "argv": [
+            "node",
+            "{package}/adapters/story/simon_native.mjs",
+            "--source",
+            "{home}/full16/story-runtime/simon-skills/source"
+          ]
+        }
+      },
+      "required_paths": [
+        "{home}/full16/story-runtime/simon-skills/setup.json",
+        "{home}/full16/story-runtime/simon-skills/venv/bin/python"
+      ]
+    },
+    "hypit": {
+      "toolchain22": true,
+      "setup": [
+        {
+          "argv": [
+            "pnpm",
+            "install",
+            "--frozen-lockfile"
+          ]
+        }
+      ],
+      "entries": {
+        "main": {
+          "argv": [
+            "{tools}/node_modules/.bin/node",
+            "{work}/bin/hypit.mjs"
+          ]
+        }
+      },
+      "required_paths": [
+        "{work}/node_modules"
+      ]
+    }
+  }
+}

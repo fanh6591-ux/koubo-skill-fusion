@@ -1,0 +1,50 @@
+test_deleted_silence_moves_later_speech_by_exact_same_amount (test_autopilot.TimelineSafetyTests.test_deleted_silence_moves_later_speech_by_exact_same_amount) ... ok
+test_even_high_confidence_cannot_cut_a_word_in_half (test_autopilot.TimelineSafetyTests.test_even_high_confidence_cannot_cut_a_word_in_half) ... ok
+test_falsely_labelled_speech_as_silence_is_rejected (test_autopilot.TimelineSafetyTests.test_falsely_labelled_speech_as_silence_is_rejected) ... ok
+test_frame_rounding_does_not_remove_extra_material (test_autopilot.TimelineSafetyTests.test_frame_rounding_does_not_remove_extra_material) ... ok
+test_input_data_is_not_mutated (test_autopilot.TimelineSafetyTests.test_input_data_is_not_mutated) ... ok
+test_no_edits_preserves_all_source_frames_and_words (test_autopilot.TimelineSafetyTests.test_no_edits_preserves_all_source_frames_and_words) ... ok
+test_no_word_times_cannot_cut_through_sentence (test_autopilot.TimelineSafetyTests.test_no_word_times_cannot_cut_through_sentence) ... ok
+test_nonfinite_or_boolean_timestamps_rejected (test_autopilot.TimelineSafetyTests.test_nonfinite_or_boolean_timestamps_rejected) ... ok
+test_overlapping_deletions_rejected (test_autopilot.TimelineSafetyTests.test_overlapping_deletions_rejected) ... ok
+test_retakes_require_listening_evidence (test_autopilot.TimelineSafetyTests.test_retakes_require_listening_evidence) ... ok
+test_silence_must_leave_edge_handles (test_autopilot.TimelineSafetyTests.test_silence_must_leave_edge_handles) ... ok
+test_srt_uses_output_times_and_preserves_chinese (test_autopilot.TimelineSafetyTests.test_srt_uses_output_times_and_preserves_chinese) ... ok
+test_stale_plan_wrong_source_duration_rejected (test_autopilot.TimelineSafetyTests.test_stale_plan_wrong_source_duration_rejected) ... ok
+test_uncertain_deletion_rejected (test_autopilot.TimelineSafetyTests.test_uncertain_deletion_rejected) ... ok
+test_whole_retaken_phrase_disappears_from_captions (test_autopilot.TimelineSafetyTests.test_whole_retaken_phrase_disappears_from_captions) ... ok
+test_doctor_core_is_machine_readable_and_does_not_claim_all_engines (test_delivery.DeliveryContractTests.test_doctor_core_is_machine_readable_and_does_not_claim_all_engines) ... ok
+test_missing_named_tools_are_not_sold_as_integrated (test_delivery.DeliveryContractTests.test_missing_named_tools_are_not_sold_as_integrated) ... ok
+test_single_entry_exposes_available_commands (test_delivery.DeliveryContractTests.test_single_entry_exposes_available_commands) ... ok
+test_complete_receipt_contract (test_director.DirectorGateTests.test_complete_receipt_contract) ... ok
+test_cues_must_be_finite_and_in_scene (test_director.DirectorGateTests.test_cues_must_be_finite_and_in_scene) ... ok
+test_cut_timeline_overlap_is_rejected (test_director.DirectorGateTests.test_cut_timeline_overlap_is_rejected) ... ok
+test_gate_invalidates_changed_contract (test_director.DirectorGateTests.test_gate_invalidates_changed_contract) ... ok
+test_gate_invalidates_changed_frame (test_director.DirectorGateTests.test_gate_invalidates_changed_frame) ... ok
+test_gate_invalidates_changed_video (test_director.DirectorGateTests.test_gate_invalidates_changed_video) ... ok
+test_gate_rejects_missing_texture (test_director.DirectorGateTests.test_gate_rejects_missing_texture) ... ok
+test_gate_rejects_palette_substitution (test_director.DirectorGateTests.test_gate_rejects_palette_substitution) ... ok
+test_gate_requires_explicit_review (test_director.DirectorGateTests.test_gate_requires_explicit_review) ... ok
+test_label_omission_fails (test_director.DirectorGateTests.test_label_omission_fails) ... ok
+test_outside_timeline_is_rejected (test_director.DirectorGateTests.test_outside_timeline_is_rejected) ... ok
+test_required_effect_cannot_disappear (test_director.DirectorGateTests.test_required_effect_cannot_disappear) ... ok
+test_same_family_does_not_count_twice (test_director.DirectorGateTests.test_same_family_does_not_count_twice) ... ok
+test_scene_duration_is_not_silently_stretched (test_director.DirectorGateTests.test_scene_duration_is_not_silently_stretched) ... ok
+test_unchanged_visual_contract_fails (test_director.DirectorGateTests.test_unchanged_visual_contract_fails) ... ok
+test_content_contract_valid (test_full16.Full16Contract.test_content_contract_valid) ... ok
+test_exact_required_set (test_full16.Full16Contract.test_exact_required_set) ... ok
+test_kid_cannot_claim_native_video (test_full16.Full16Contract.test_kid_cannot_claim_native_video) ... ok
+test_missing_engine_assessment (test_full16.Full16Contract.test_missing_engine_assessment) ... ok
+test_missing_package_lock_fails (test_full16.Full16Contract.test_missing_package_lock_fails) ... ok
+test_short_pin_rejected (test_full16.Full16Contract.test_short_pin_rejected) ... ok
+test_static_same_state_rejected (test_full16.Full16Contract.test_static_same_state_rejected) ... ok
+test_unrelated_quote_rejected (test_full16.Full16Contract.test_unrelated_quote_rejected) ... ok
+test_unselected_engine (test_full16.Full16Contract.test_unselected_engine) ... ok
+test_analyze_apply_and_finalize_preserve_cut_duration_and_audio (test_media_smoke.MediaSmokeTests.test_analyze_apply_and_finalize_preserve_cut_duration_and_audio) ... ok
+test_missing_scene_and_unreadable_labels_rejected (test_paper.PaperTests.test_missing_scene_and_unreadable_labels_rejected) ... ok
+test_paper_frame_is_deterministic_and_moves_on_twos (test_paper.PaperTests.test_paper_frame_is_deterministic_and_moves_on_twos) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 6.875s
+
+OK

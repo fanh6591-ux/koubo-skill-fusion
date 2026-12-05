@@ -1,0 +1,6 @@
+[
+ { "name": "cac-art20", "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm", "find": "第二十条 对来源于中华人民共和国境外", "mark": "对来源于中华人民共和国境外向境内提供生成式人工智能服务不符合法律、行政法规和本办法规定的，国家网信部门应当通知有关机构采取技术措施和其他必要措施予以处置", "pad": 140, "h": 520 },
+ { "name": "cac-head", "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm", "find": "生成式人工智能服务管理暂行办法", "pad": 30, "h": 700 },
+ { "name": "anthropic-restrict", "url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions", "find": "This update prohibits companies", "mark": "This update prohibits companies or organizations whose ownership structures subject them to control from jurisdictions where our products are not permitted, like China, regardless of where they operate.", "pad": 80, "h": 520 },
+ { "name": "deepseek-license", "url": "https://github.com/deepseek-ai/DeepSeek-R1", "find": "DeepSeek-R1 series support commercial use", "mark": "DeepSeek-R1 series support commercial use, allow for any modifications and derivative works", "pad": 120, "h": 420 }
+]

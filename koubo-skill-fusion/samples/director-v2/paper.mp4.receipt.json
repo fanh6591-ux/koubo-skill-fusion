@@ -1,0 +1,54 @@
+{
+  "engine": "anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "meta": {
+    "title": "从资料到有效信息",
+    "W": 1000,
+    "H": 900,
+    "fps": 30,
+    "bpm": 60,
+    "durationFrames": 360,
+    "step": 2,
+    "placeholders": [],
+    "hasAudio": false,
+    "shots": [
+      {
+        "id": "paper-cut",
+        "start": 0,
+        "end": 360
+      }
+    ]
+  },
+  "sha256": "86e0ea4277314891ba8cc2fae15ccf6e28c733d2908b102f0235d4638e5ff4e6",
+  "proofs": [
+    {
+      "frame": 0,
+      "path": "/root/koubo-v2/benchmark/generic/paper-frames/0.png",
+      "sha256": "170a0a3daa41f729e47714eef3d6fa98c6e783736b40c823dbccf8cd14ae4bcb"
+    },
+    {
+      "frame": 72,
+      "path": "/root/koubo-v2/benchmark/generic/paper-frames/72.png",
+      "sha256": "4aac9ab59376773b90c29929be55d4c393de70287dc080bc76d379eebfeacd80"
+    },
+    {
+      "frame": 180,
+      "path": "/root/koubo-v2/benchmark/generic/paper-frames/180.png",
+      "sha256": "0c8c5f930760f7779a8bb8dca9eed1f887302d61e8193bf0d1424f05221a064b"
+    },
+    {
+      "frame": 288,
+      "path": "/root/koubo-v2/benchmark/generic/paper-frames/288.png",
+      "sha256": "e590ab345abab3459bb22aedbf37b83110fb93cec70ad9371743919e1e2c80e9"
+    },
+    {
+      "frame": 359,
+      "path": "/root/koubo-v2/benchmark/generic/paper-frames/359.png",
+      "sha256": "b07a759d90d3a1edcf5d0f370580ae709986e6e61fac7071573616517eff37ce"
+    }
+  ],
+  "deterministic": true,
+  "unique_frame_hashes": 179,
+  "on_twos": true,
+  "visual_review": "pending"
+}

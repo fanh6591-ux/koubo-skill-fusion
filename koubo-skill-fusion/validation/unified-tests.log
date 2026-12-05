@@ -1,0 +1,27 @@
+test_added_public_file_rejected (test_unified.Unified.test_added_public_file_rejected) ... ok
+test_audio_required_not_silently_ignored (test_unified.Unified.test_audio_required_not_silently_ignored) ... ok
+test_changed_plan_during_render_never_commits (test_unified.Unified.test_changed_plan_during_render_never_commits) ... ok
+test_default_routing (test_unified.Unified.test_default_routing) ... ok
+test_even_short_audio_overrun_is_rejected (test_unified.Unified.test_even_short_audio_overrun_is_rejected) ... ok
+test_existing_output_preserved (test_unified.Unified.test_existing_output_preserved) ... ok
+test_missing_skill_reason_blocked (test_unified.Unified.test_missing_skill_reason_blocked) ... ok
+test_native_clip_receipt_must_match (test_unified.Unified.test_native_clip_receipt_must_match) ... ok
+test_native_duration_rounds_up_to_output_frame (test_unified.Unified.test_native_duration_rounds_up_to_output_frame) ... ok
+test_nested_native_metadata_rejected (test_unified.Unified.test_nested_native_metadata_rejected) ... ok
+test_never_overwrite_project (test_unified.Unified.test_never_overwrite_project) ... ok
+test_output_change_invalidates_review (test_unified.Unified.test_output_change_invalidates_review) ... ok
+test_pending_understanding_blocked (test_unified.Unified.test_pending_understanding_blocked) ... ok
+test_plan_change_invalidates_output_review (test_unified.Unified.test_plan_change_invalidates_output_review) ... ok
+test_private_evidence_not_published (test_unified.Unified.test_private_evidence_not_published) ... ok
+test_public_projection_drops_private_extensions (test_unified.Unified.test_public_projection_drops_private_extensions) ... ok
+test_public_symlink_rejected (test_unified.Unified.test_public_symlink_rejected) ... ok
+test_simon_requires_native_guide (test_unified.Unified.test_simon_requires_native_guide) ... ok
+test_source_change_rejected (test_unified.Unified.test_source_change_rejected) ... ok
+test_tts_requires_network_intent (test_unified.Unified.test_tts_requires_network_intent) ... ok
+test_unmapped_scene_blocked (test_unified.Unified.test_unmapped_scene_blocked) ... ok
+test_wrong_guide_hash_blocked (test_unified.Unified.test_wrong_guide_hash_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.343s
+
+OK

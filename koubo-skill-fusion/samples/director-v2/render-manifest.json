@@ -1,0 +1,47 @@
+{
+  "schema": "koubo-render/2",
+  "plan_sha256": "b20e69e2d56609d08654b1da70269d1ddd198c2bb59d1c2ffeb8af2d03b539b1",
+  "engine_commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "shots": [
+    {
+      "id": "compare",
+      "family": "kinetic-type",
+      "path": "/root/koubo-v2/benchmark/generic/compare.mp4",
+      "sha256": "fdc38b4b958a987d99d71ed3426c9eb29f5e414476b6b7c70baa34661f3ec726",
+      "start_frame": 0,
+      "end_frame": 180
+    },
+    {
+      "id": "paper",
+      "family": "paper-cut",
+      "path": "/root/koubo-v2/benchmark/generic/paper.mp4",
+      "sha256": "86e0ea4277314891ba8cc2fae15ccf6e28c733d2908b102f0235d4638e5ff4e6",
+      "start_frame": 180,
+      "end_frame": 540
+    },
+    {
+      "id": "workflow",
+      "family": "ink-drawing",
+      "path": "/root/koubo-v2/benchmark/generic/workflow.mp4",
+      "sha256": "40ff7b2a197d19d29bf88bb4511e09e5e44142f9b9f1a7f4c3ef5f9e9ffb1126",
+      "start_frame": 540,
+      "end_frame": 900
+    },
+    {
+      "id": "practice",
+      "family": "character-action",
+      "path": "/root/koubo-v2/benchmark/generic/practice.mp4",
+      "sha256": "9af07fd68f2c7ddecd318b15b2414d5506800771bfc5dc9beea846495142c929",
+      "start_frame": 900,
+      "end_frame": 1260
+    },
+    {
+      "id": "services",
+      "family": "spatial-layers",
+      "path": "/root/koubo-v2/benchmark/generic/services.mp4",
+      "sha256": "6a3b5cf54425c7ab19adcea0478444161469078540757c3ceda5ec02f770651b",
+      "start_frame": 1260,
+      "end_frame": 1500
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "isaac-motion-story/1",
+  "id": "paper-feedback-loop",
+  "source": {
+    "kind": "text"
+  },
+  "article": {
+    "title": "检查失败以后，下一步做什么？",
+    "sections": [
+      {
+        "id": "feedback",
+        "title": "把“再试一次”变成有原因的修正",
+        "paragraphs": [
+          "如果目标没有说清楚，重复提交同一份材料，通常无法解决问题。先检查缺了什么，再补充目标和示例，之后用相同标准重新验证。",
+          "纸张沿着明确的路径走一圈：提交任务 → 发现缺项 → 补充材料 → 重新检查 → 通过后交付。修正回到检查环节，而不是绕过检查直接进入结果。"
+        ],
+        "scene_id": "paper-feedback"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "paper-feedback",
+      "kind": "feedback",
+      "title": "发现缺项，再带着修正回到检查",
+      "labels": {
+        "description": "任务缺少验收目标，先补充目标和示例，再回到材料检查；符合要求以后才能交付。"
+      },
+      "duration_ms": 16000
+    }
+  ]
+}

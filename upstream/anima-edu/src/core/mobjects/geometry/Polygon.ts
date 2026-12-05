@@ -1,0 +1,25 @@
+import { VMobject } from '../VMobject';
+import { BezierPath, Vector } from '../../math';
+
+export class Polygon extends VMobject {
+    readonly vertices: Vector[];
+
+    constructor(...points: Array<[number, number]>) {
+        super();
+        this.vertices = points.map(([x, y]) => new Vector(x, y));
+        this.generatePath();
+    }
+
+    private generatePath(): void {
+        if (this.vertices.length === 0) return;
+
+        const path = new BezierPath();
+        path.moveTo(this.vertices[0]!);
+        for (let i = 1; i < this.vertices.length; i++) {
+            path.lineTo(this.vertices[i]!);
+        }
+        path.closePath();
+        this.paths = [path];
+    }
+}
+

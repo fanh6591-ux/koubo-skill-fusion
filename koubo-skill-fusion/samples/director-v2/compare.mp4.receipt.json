@@ -1,0 +1,53 @@
+{
+  "engine": "anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "meta": {
+    "title": "比较两个关注点",
+    "W": 1000,
+    "H": 900,
+    "fps": 30,
+    "bpm": 60,
+    "durationFrames": 180,
+    "placeholders": [],
+    "hasAudio": false,
+    "shots": [
+      {
+        "id": "kinetic-type",
+        "start": 0,
+        "end": 180
+      }
+    ]
+  },
+  "sha256": "fdc38b4b958a987d99d71ed3426c9eb29f5e414476b6b7c70baa34661f3ec726",
+  "proofs": [
+    {
+      "frame": 0,
+      "path": "/root/koubo-v2/benchmark/generic/compare-frames/0.png",
+      "sha256": "6f43e064d0080067cce597e40d32bd5cc2dfbdbcd61b8d58d676f6e463a7e28d"
+    },
+    {
+      "frame": 36,
+      "path": "/root/koubo-v2/benchmark/generic/compare-frames/36.png",
+      "sha256": "b3ef7f610f5faf31f3e1ffed3dbcbb718c4312f48b471630472e56a1903960eb"
+    },
+    {
+      "frame": 90,
+      "path": "/root/koubo-v2/benchmark/generic/compare-frames/90.png",
+      "sha256": "7f22e35b50bf76d62d494c9e073cc733a7317ffad9f73df3545d0694b2a5261c"
+    },
+    {
+      "frame": 144,
+      "path": "/root/koubo-v2/benchmark/generic/compare-frames/144.png",
+      "sha256": "7f22e35b50bf76d62d494c9e073cc733a7317ffad9f73df3545d0694b2a5261c"
+    },
+    {
+      "frame": 179,
+      "path": "/root/koubo-v2/benchmark/generic/compare-frames/179.png",
+      "sha256": "7f22e35b50bf76d62d494c9e073cc733a7317ffad9f73df3545d0694b2a5261c"
+    }
+  ],
+  "deterministic": true,
+  "unique_frame_hashes": 31,
+  "on_twos": null,
+  "visual_review": "pending"
+}

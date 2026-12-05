@@ -1,0 +1,1 @@
+原生样例：seecode.json是自编关系图；kid-brief.json是虚构测试输入。Remotion/Shotcraft/Talkcraft/Anima的工程生成器 materialize.py 注入已准备的runtime路径，实际组件仍从完整下载的源码引用。所有样例是调用测试，不保证适配任意口播。Tinycharts与Hypit测试使用下载源码自带的官方例子，见调用指南，未把上游示例源码转存进本包。叙事四项真实音频测试工程在独立私有验证附件中；对新视频必须换真实原声/逐句时间并重新复核，不能挪用示例的审核记录。

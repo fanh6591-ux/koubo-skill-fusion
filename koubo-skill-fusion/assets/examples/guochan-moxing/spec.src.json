@@ -1,0 +1,248 @@
+{
+ "series": "AI 行业建议",
+ "topic": "不要嫌弃国产模型",
+ "keywords": [
+  "国产模型",
+  "国产的模型",
+  "国产的壳",
+  "海外模型",
+  "合规",
+  "违规",
+  "落不了地",
+  "落地",
+  "FDE",
+  "WorkBuddy",
+  "DeepSeek",
+  "Claude",
+  "Codex",
+  "两条线",
+  "押注",
+  "降智",
+  "大洋",
+  "思维能力",
+  "三十句话",
+  "实战经验"
+ ],
+ "caption_fixes": {
+  "沃克巴蒂": "WorkBuddy",
+  "workbuddy": "WorkBuddy",
+  "Claro": "Claude",
+  "Cloucode": "Claude Code",
+  "重压住": "重押注",
+  "压中": "押中",
+  "压注": "押注",
+  "降值": "降智",
+  "Acerpic": "Anthropic",
+  "Codex 分号": "Codex 封号"
+ },
+ "chapters": [
+  {
+   "phrase": "哎，说实在",
+   "title": "别急着嫌弃国产",
+   "sub": "做 FDE 落地，绕不开国产模型",
+   "bg": "#f3eee6",
+   "acc": "#c8443a"
+  },
+  {
+   "phrase": "FDE 没有落地",
+   "title": "合规这道坎",
+   "sub": "FDE 落不了地，原因在哪？",
+   "bg": "#f6ebe2",
+   "acc": "#c2410c"
+  },
+  {
+   "phrase": "很多人痴迷于",
+   "title": "差距要认清",
+   "sub": "思维能力确实差，但交付是另一回事",
+   "bg": "#e9eef5",
+   "acc": "#2563eb"
+  },
+  {
+   "phrase": "起码说，我是这么认为",
+   "title": "两条线",
+   "sub": "企业交付一条，自己使用一条",
+   "bg": "#e7f0e8",
+   "acc": "#15803d"
+  },
+  {
+   "phrase": "大家要思考一件事",
+   "title": "未来会断供",
+   "sub": "技术押注往国产靠",
+   "bg": "#f1ebe1",
+   "acc": "#7c3aed"
+  }
+ ],
+ "cards": [
+  {
+   "type": "video",
+   "phrase": "哎，说实在",
+   "until": {
+    "phrase": "FDE 没有落地"
+   },
+   "file": "s1.mp4"
+  },
+  {
+   "type": "video",
+   "phrase": "你要知道，任何一家合规的公司",
+   "until": {
+    "phrase": "甚至说那些智能体"
+   },
+   "file": "s3.mp4"
+  },
+  {
+   "type": "video",
+   "phrase": "甚至说那些智能体",
+   "until": {
+    "phrase": "国内模型现在开源"
+   },
+   "file": "s4.mp4"
+  },
+  {
+   "type": "chips",
+   "phrase": "国内模型现在开源",
+   "until": {
+    "phrase": "很多人痴迷于"
+   },
+   "title": "国内现成的选择",
+   "items": [
+    "开源",
+    "可改造",
+    "可定制"
+   ]
+  },
+  {
+   "type": "shot",
+   "pos": "top",
+   "phrase": "无论是 DeepSeek",
+   "until": {
+    "phrase": "很多人痴迷于"
+   },
+   "src": "pages/deepseek-crop.png",
+   "ratio": 0.28,
+   "label": "DeepSeek-R1 官方 GitHub：MIT 许可，支持商用、允许修改和衍生（github.com/deepseek-ai/DeepSeek-R1）"
+  },
+  {
+   "type": "video",
+   "phrase": "很多人痴迷于",
+   "until": {
+    "phrase": "国产模型它确实"
+   },
+   "file": "s6.mp4"
+  },
+  {
+   "type": "video",
+   "phrase": "国产模型它确实",
+   "until": {
+    "phrase": "这个差距我们要认清"
+   },
+   "file": "s7.mp4"
+  },
+  {
+   "type": "stamp",
+   "pos": "top",
+   "phrase": "这个差距我们要认清",
+   "until": {
+    "phrase": "但是，这个在正式做"
+   },
+   "title": "差距要认清"
+  },
+  {
+   "type": "stamp",
+   "pos": "top",
+   "phrase": "但是，这个在正式做",
+   "until": {
+    "phrase": "起码说，我是这么认为"
+   },
+   "title": "但交付是另一回事"
+  },
+  {
+   "type": "video",
+   "phrase": "起码说，我是这么认为",
+   "until": {
+    "phrase": "我现在其实不强求"
+   },
+   "file": "s9.mp4",
+   "w": 1340,
+   "h": 1206,
+   "cropBottom": 0
+  },
+  {
+   "type": "stamp",
+   "pos": "top",
+   "phrase": "我现在其实不强求",
+   "until": {
+    "phrase": "大家要思考一件事"
+   },
+   "title": "不强求，按需求来"
+  },
+  {
+   "type": "video",
+   "phrase": "大家要思考一件事",
+   "until": {
+    "phrase": "啊，我我当然没有"
+   },
+   "file": "s11.mp4"
+  },
+  {
+   "type": "video",
+   "phrase": "啊，我我当然没有",
+   "until": {
+    "phrase": "所以说我建议"
+   },
+   "file": "s12.mp4"
+  },
+  {
+   "type": "video",
+   "phrase": "所以说我建议",
+   "until": {
+    "phrase": "频不得"
+   },
+   "file": "s13.mp4",
+   "w": 1026,
+   "h": 1008,
+   "cropBottom": 0
+  },
+  {
+   "type": "shot",
+   "pos": "top",
+   "phrase": "Anthropic，它说白了",
+   "until": {
+    "phrase": "但是呢，Codex 它更坏"
+   },
+   "src": "pages/anthropic-crop.png",
+   "ratio": 0.463,
+   "label": "Anthropic 官方公告 2025-09-04：受中国等地控制的公司，无论在哪运营，都不能用其服务"
+  },
+  {
+   "type": "stamp",
+   "pos": "top",
+   "phrase": "也要往国产的模型上",
+   "until": {
+    "phrase": "频不得"
+   },
+   "title": "技术押注 → 国产模型"
+  }
+ ],
+ "ending": {
+  "phrase": "频不得",
+  "title": "AI 行业建议",
+  "chips": [
+   "实战经验",
+   "点赞",
+   "关注"
+  ]
+ },
+ "input": {
+  "mode": "capwise",
+  "camera": {
+   "w": 1280,
+   "h": 720,
+   "rect": [
+    410,
+    0,
+    540,
+    720
+   ]
+  }
+ }
+}

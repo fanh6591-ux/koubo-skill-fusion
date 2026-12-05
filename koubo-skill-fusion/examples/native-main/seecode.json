@@ -1,0 +1,42 @@
+{
+  "type": "flowchart",
+  "title": "技术为什么还要学",
+  "subtitle": "理解能做什么，才能把需求说清楚",
+  "motion": "reveal",
+  "watermark": true,
+  "lang": "zh-CN",
+  "fonts": "system",
+  "nodes": [
+    {
+      "id": "tech",
+      "label": "理解技术",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": "bounds",
+      "label": "能力边界",
+      "row": 0,
+      "col": 1,
+      "focal": true
+    },
+    {
+      "id": "needs",
+      "label": "定义需求",
+      "row": 0,
+      "col": 2
+    }
+  ],
+  "edges": [
+    [
+      "tech",
+      "bounds",
+      "认识"
+    ],
+    [
+      "bounds",
+      "needs",
+      "明确"
+    ]
+  ]
+}

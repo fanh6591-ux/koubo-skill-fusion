@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "distinct_families": [
+    "character-action",
+    "ink-drawing",
+    "kinetic-type",
+    "paper-cut",
+    "spatial-layers"
+  ],
+  "reviewer": "n9Tnux：实际查看五组通用样例共25张渲染帧",
+  "scope": "File integrity + explicit host visual review; no automatic aesthetic judgment or ear listening."
+}

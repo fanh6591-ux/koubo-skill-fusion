@@ -1,0 +1,103 @@
+{
+  "schema": "koubo-review/2",
+  "plan_sha256": "b20e69e2d56609d08654b1da70269d1ddd198c2bb59d1c2ffeb8af2d03b539b1",
+  "reviewer": "n9Tnux：实际查看五组通用样例共25张渲染帧",
+  "shots": [
+    {
+      "id": "compare",
+      "sha256": "fdc38b4b958a987d99d71ed3426c9eb29f5e414476b6b7c70baa34661f3ec726",
+      "observed_family": "kinetic-type",
+      "verdict": "pass",
+      "features": {
+        "typographic_hierarchy": true,
+        "word_timed_reveal": true
+      },
+      "evidence": [
+        "0.png",
+        "36.png",
+        "90.png",
+        "144.png",
+        "179.png"
+      ],
+      "notes": "查看五帧：先出现可靠性及黄色下划线，再出现吸引力及蓝绿色下划线，两个标题层次和分区明确，均未越界。"
+    },
+    {
+      "id": "paper",
+      "sha256": "86e0ea4277314891ba8cc2fae15ccf6e28c733d2908b102f0235d4638e5ff4e6",
+      "observed_family": "paper-cut",
+      "verdict": "pass",
+      "features": {
+        "cut_edges": true,
+        "layer_shadows": true,
+        "object_action": true,
+        "on_twos": true,
+        "paper_texture": true
+      },
+      "evidence": [
+        "0.png",
+        "72.png",
+        "180.png",
+        "288.png",
+        "359.png"
+      ],
+      "notes": "查看五帧：真实纸纹毛边投影可辨，纸堆移向筛网、重复资料落入移除盒、保留十份进入右侧绿盒；一百份与十份已替换成通用文案。新runner全180组相邻帧对hash一致。"
+    },
+    {
+      "id": "workflow",
+      "sha256": "40ff7b2a197d19d29bf88bb4511e09e5e44142f9b9f1a7f4c3ef5f9e9ffb1126",
+      "observed_family": "ink-drawing",
+      "verdict": "pass",
+      "features": {
+        "connected_process": true,
+        "cue_sync": true,
+        "progressive_strokes": true
+      },
+      "evidence": [
+        "0.png",
+        "72.png",
+        "180.png",
+        "288.png",
+        "359.png"
+      ],
+      "notes": "查看五帧：三个节点按时间先后绘制，明确任务、拆解步骤、实际执行之间红箭头连通；三节点布局没有沿用六节点的额外空节点。"
+    },
+    {
+      "id": "practice",
+      "sha256": "9af07fd68f2c7ddecd318b15b2414d5506800771bfc5dc9beea846495142c929",
+      "observed_family": "character-action",
+      "verdict": "pass",
+      "features": {
+        "cause_and_effect": true,
+        "consistent_character": true,
+        "physical_action": true
+      },
+      "evidence": [
+        "0.png",
+        "72.png",
+        "180.png",
+        "288.png",
+        "359.png"
+      ],
+      "notes": "查看五帧：同一角色站立、摊手后移动到桌前，红笔在桌前纸面位置，蓝色线条可见；手册和会做问句已替换原先数学与650数值，无遮挡。静帧不证明连续笔尖描线。"
+    },
+    {
+      "id": "services",
+      "sha256": "6a3b5cf54425c7ab19adcea0478444161469078540757c3ceda5ec02f770651b",
+      "observed_family": "spatial-layers",
+      "verdict": "pass",
+      "features": {
+        "cue_sync": true,
+        "separate_layers": true,
+        "spatial_depth": true
+      },
+      "evidence": [
+        "0.png",
+        "48.png",
+        "120.png",
+        "192.png",
+        "239.png"
+      ],
+      "notes": "查看五帧：资料、工具、练习、实践逐层展开，引导线对应右侧标签；四层有空间错落且文字未重叠，明确是二维等轴示意。"
+    }
+  ]
+}

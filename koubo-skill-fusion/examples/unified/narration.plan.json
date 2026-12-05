@@ -1,0 +1,269 @@
+{
+  "schema": "koubo-plan/4",
+  "source_sha256": "",
+  "review": {
+    "status": "reviewed",
+    "summary": "交付是有条件的：缺项后补充并复查，只有满足相同条件才输出。",
+    "audience": "需要把工作流程讲清楚的读者",
+    "observations": [
+      {
+        "meaning": "口播稿说明满足条件再交付，缺少信息则返回补充。"
+      },
+      {
+        "meaning": "原文的补充动作返回检查，不能跳过复查直接成功。"
+      }
+    ],
+    "audio": "not-applicable"
+  },
+  "skills": [
+    {
+      "id": "anidoodle",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "plugins/anidoodle/skills/anidoodle/SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "remotion-skills",
+      "use": "method",
+      "reason": "复用按固定时间而非等待墙钟驱动每帧、测量实际音频后安排镜头的原则。",
+      "guide": "skills/remotion-best-practices/SKILL.md",
+      "guide_sha256": "a600da0fe84c793cce9250460d0354383566f5ad186081e0e12f3f990591f876"
+    },
+    {
+      "id": "seecode",
+      "use": "native",
+      "reason": "使用原生流程图布局表达检查、补充、复查和有条件交付。",
+      "guide": "skills/seecode/SKILL.md",
+      "guide_sha256": "50b4d4e41c0da65bc02e5def0b87d66c9b03c4461ab1766ae4e11d88425907e2"
+    },
+    {
+      "id": "anatomy",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "anima-edu",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "skills/SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "machine",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "teardown",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "tinycharts",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "tinycharts/SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "shotcraft",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "talkcraft",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "vox-director",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "kid-papercraft",
+      "use": "method",
+      "reason": "采用纸张对象和实物分层表达反馈动作；几何与动画由原创SVG适配器实现，不声称Kid原生渲染。",
+      "guide": "SKILL.md",
+      "guide_sha256": "43d855948d462d6b7ed4ade7f88441580440f3e22214f5d435e9c89a4017ba04"
+    },
+    {
+      "id": "stickman",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "skills/directing-stickman-videos/SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "sweety",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "skills/sweety-handdraw-video/SKILL.md",
+      "guide_sha256": ""
+    },
+    {
+      "id": "simon-skills",
+      "use": "native",
+      "reason": "实际调用白板技能的 tts-edge.py 生成中文旁白；先测量音频，再安排动画。",
+      "guide": "skills/whiteboard-video/SKILL.md",
+      "guide_sha256": "c2aac93d02fc8e65e9aea4864c02e6cdd2fce0e152ec844e4746ef4c05a44bfe"
+    },
+    {
+      "id": "hypit",
+      "use": "skip",
+      "reason": "本例只讲检查反馈，不需要此引擎的额外画面；保留原生入口供适合的段落调用。",
+      "guide": "skills/hypit/SKILL.md",
+      "guide_sha256": ""
+    }
+  ],
+  "relationships": [
+    {
+      "from": "decision-map",
+      "to": "feedback-loop",
+      "because": "先解释条件分支，再用纸艺动作显示补充和复查如何发生。"
+    }
+  ],
+  "story": {
+    "schema": "isaac-motion-story/1",
+    "id": "check-before-delivery",
+    "source": {
+      "kind": "text"
+    },
+    "article": {
+      "title": "先检查，再交付",
+      "sections": [
+        {
+          "id": "why-check",
+          "title": "让交付有明确的条件",
+          "paragraphs": [
+            "资料齐全不代表结果正确。把输入送到检查环节：满足条件才交付；缺少信息时返回补充，再用同一标准复查。"
+          ],
+          "scene_id": "decision-map"
+        },
+        {
+          "id": "close-loop",
+          "title": "让反馈带来下一步行动",
+          "paragraphs": [
+            "每个反馈都应指明缺什么、怎么补、怎样才算通过。补充材料重新进入检查，形成完整的反馈循环。"
+          ],
+          "scene_id": "feedback-loop"
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "decision-map",
+        "kind": "seecode",
+        "title": "先判断条件，再决定下一步",
+        "duration_ms": 6000,
+        "native_spec": {
+          "type": "flowchart",
+          "title": "交付的条件",
+          "subtitle": "补充材料后必须重新检查",
+          "lang": "zh-CN",
+          "nodes": [
+            {
+              "id": "input",
+              "label": "提交资料",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "id": "check",
+              "label": "检查条件",
+              "row": 1,
+              "col": 0,
+              "focal": true
+            },
+            {
+              "id": "repair",
+              "label": "补充信息",
+              "row": 2,
+              "col": 0
+            },
+            {
+              "id": "done",
+              "label": "通过交付",
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "edges": [
+            [
+              "input",
+              "check",
+              "提交"
+            ],
+            [
+              "check",
+              "repair",
+              "缺项"
+            ],
+            [
+              "repair",
+              "check",
+              "复查"
+            ],
+            [
+              "check",
+              "done",
+              "通过"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "feedback-loop",
+        "kind": "feedback",
+        "title": "缺项 → 补充 → 再检查 → 通过交付",
+        "duration_ms": 8000,
+        "labels": {
+          "input": "提交资料",
+          "missing": "少一项",
+          "repaired": "资料齐全",
+          "check": "检查条件",
+          "waiting": "先检查",
+          "reason": "信息不完整",
+          "retry": "重新检查",
+          "passed": "满足条件",
+          "repair": "补充信息",
+          "repair_detail": "补齐缺少项",
+          "deliver": "交付结果",
+          "deliver_detail": "仅通过后交付",
+          "stamp": "已通过",
+          "fail_label": "缺项",
+          "pass_label": "通过",
+          "retry_label": "再检查",
+          "description": "缺少的信息被补齐后重新接受检查，通过后才交付。"
+        }
+      }
+    ]
+  },
+  "narration": {
+    "mode": "simon-edge",
+    "voice": "zh-CN-YunxiNeural",
+    "segments": [
+      {
+        "scene_id": "decision-map",
+        "text": "资料交上来，先检查。满足条件再交付，缺少信息就返回补充。"
+      },
+      {
+        "scene_id": "feedback-loop",
+        "text": "补充后重新检查。反馈说清缺什么，改完以后，再按同一标准确认。"
+      }
+    ]
+  }
+}

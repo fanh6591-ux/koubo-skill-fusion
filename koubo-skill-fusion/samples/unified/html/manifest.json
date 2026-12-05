@@ -1,0 +1,116 @@
+{
+  "schema": "koubo-public-story/4",
+  "id": "check-before-delivery",
+  "source": {
+    "kind": "text"
+  },
+  "article": {
+    "title": "先检查，再交付",
+    "sections": [
+      {
+        "id": "why-check",
+        "title": "让交付有明确的条件",
+        "paragraphs": [
+          "资料齐全不代表结果正确。把输入送到检查环节：满足条件才交付；缺少信息时返回补充，再用同一标准复查。"
+        ],
+        "scene_id": "decision-map"
+      },
+      {
+        "id": "close-loop",
+        "title": "让反馈带来下一步行动",
+        "paragraphs": [
+          "每个反馈都应指明缺什么、怎么补、怎样才算通过。补充材料重新进入检查，形成完整的反馈循环。"
+        ],
+        "scene_id": "feedback-loop"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "decision-map",
+      "kind": "seecode",
+      "title": "先判断条件，再决定下一步",
+      "duration_ms": 6000,
+      "native_spec": {
+        "type": "flowchart",
+        "title": "交付的条件",
+        "subtitle": "补充材料后必须重新检查",
+        "lang": "zh-CN",
+        "nodes": [
+          {
+            "id": "input",
+            "label": "提交资料",
+            "row": 0,
+            "col": 0
+          },
+          {
+            "id": "check",
+            "label": "检查条件",
+            "row": 1,
+            "col": 0,
+            "focal": true
+          },
+          {
+            "id": "repair",
+            "label": "补充信息",
+            "row": 2,
+            "col": 0
+          },
+          {
+            "id": "done",
+            "label": "通过交付",
+            "row": 1,
+            "col": 1
+          }
+        ],
+        "edges": [
+          [
+            "input",
+            "check",
+            "提交"
+          ],
+          [
+            "check",
+            "repair",
+            "缺项"
+          ],
+          [
+            "repair",
+            "check",
+            "复查"
+          ],
+          [
+            "check",
+            "done",
+            "通过"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "feedback-loop",
+      "kind": "feedback",
+      "title": "缺项 → 补充 → 再检查 → 通过交付",
+      "duration_ms": 8000,
+      "labels": {
+        "input": "提交资料",
+        "missing": "少一项",
+        "repaired": "资料齐全",
+        "check": "检查条件",
+        "waiting": "先检查",
+        "reason": "信息不完整",
+        "retry": "重新检查",
+        "passed": "满足条件",
+        "repair": "补充信息",
+        "repair_detail": "补齐缺少项",
+        "deliver": "交付结果",
+        "deliver_detail": "仅通过后交付",
+        "stamp": "已通过",
+        "fail_label": "缺项",
+        "pass_label": "通过",
+        "retry_label": "再检查",
+        "description": "缺少的信息被补齐后重新接受检查，通过后才交付。"
+      }
+    }
+  ]
+}

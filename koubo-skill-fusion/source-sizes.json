@@ -1,0 +1,167 @@
+{
+  "measured_at": "2026-11-24T07:04:41Z",
+  "engines": [
+    {
+      "id": "anidoodle",
+      "repository": "https://github.com/alexgreensh/anidoodle",
+      "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+      "download_url": "https://codeload.github.com/alexgreensh/anidoodle/tar.gz/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+      "archive_bytes": 42513575,
+      "archive_sha256": "39c2795eb880197df20511fed75ce4d064d7fa4e6bbb3cf9c7c64266aa5f26f8",
+      "archive_unpacked_file_bytes": 54450761,
+      "archive_files": 1845
+    },
+    {
+      "id": "remotion-skills",
+      "repository": "https://github.com/remotion-dev/skills",
+      "commit": "6f55706d1069e512430582ad86e4e57dc07afe1b",
+      "download_url": "https://codeload.github.com/remotion-dev/skills/tar.gz/6f55706d1069e512430582ad86e4e57dc07afe1b",
+      "archive_bytes": 280213,
+      "archive_sha256": "6f9ebc5915a2c48d06d4a4a7da56b1a29127cf6d3e1d2d9aca1af887ced84ee9",
+      "archive_unpacked_file_bytes": 915585,
+      "archive_files": 265
+    },
+    {
+      "id": "seecode",
+      "repository": "https://github.com/Aryanutkarsh/SeeCode",
+      "commit": "9967db28e86e0e212d4ddf5a60f90fe62f3436c0",
+      "download_url": "https://codeload.github.com/Aryanutkarsh/SeeCode/tar.gz/9967db28e86e0e212d4ddf5a60f90fe62f3436c0",
+      "archive_bytes": 18895317,
+      "archive_sha256": "de2113fb6d8fe42b72ff13ec3f3368f3505813ea207af2e713bf25be667a5aab",
+      "archive_unpacked_file_bytes": 25859415,
+      "archive_files": 496
+    },
+    {
+      "id": "anatomy",
+      "repository": "https://github.com/wheresryan22/anatomy",
+      "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "download_url": "https://codeload.github.com/wheresryan22/anatomy/tar.gz/1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "archive_bytes": 14235794,
+      "archive_sha256": "357e60468f3fe57313b9683af46b74c027d557dbfad063e69156b16505835ba1",
+      "archive_unpacked_file_bytes": 27648351,
+      "archive_files": 173
+    },
+    {
+      "id": "anima-edu",
+      "repository": "https://github.com/RedWilly/Anima",
+      "commit": "0fc377b5467114cbf65654a85f0b64d7ac96ec23",
+      "download_url": "https://codeload.github.com/RedWilly/Anima/tar.gz/0fc377b5467114cbf65654a85f0b64d7ac96ec23",
+      "archive_bytes": 494638,
+      "archive_sha256": "927eb6f5cd3d10e2837a1f5f649444201316558de34e228749b9d15df98177ea",
+      "archive_unpacked_file_bytes": 1352785,
+      "archive_files": 211
+    },
+    {
+      "id": "machine",
+      "repository": "https://github.com/AirsupHQ/machine-skill",
+      "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+      "download_url": "https://codeload.github.com/AirsupHQ/machine-skill/tar.gz/e0bd066ac5beaf48512935de2fc0f0e55636853a",
+      "archive_bytes": 9886969,
+      "archive_sha256": "e9b033ff374cbd3fc140a1e15c5717076b79f2a5fd10ac42e89231197e82a5b6",
+      "archive_unpacked_file_bytes": 10619024,
+      "archive_files": 53
+    },
+    {
+      "id": "teardown",
+      "repository": "https://github.com/elvarofficial/teardown",
+      "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+      "download_url": "https://codeload.github.com/elvarofficial/teardown/tar.gz/a91262ac1109051e014662d42ecb0b7bc1f113b1",
+      "archive_bytes": 15105276,
+      "archive_sha256": "11da9b1b6600b0453fb26acccec7bc87bb3236d3980e786c43c5e55d592b7eae",
+      "archive_unpacked_file_bytes": 15620801,
+      "archive_files": 73
+    },
+    {
+      "id": "tinycharts",
+      "repository": "https://github.com/tunglt1810/tinycharts",
+      "commit": "d235714ffed06f1f09edccd527f725f901180371",
+      "download_url": "https://codeload.github.com/tunglt1810/tinycharts/tar.gz/d235714ffed06f1f09edccd527f725f901180371",
+      "archive_bytes": 53112508,
+      "archive_sha256": "0e081168a6ea3619d272cf786d574863d6bb831cb3d7fa4c16f75d17585491ec",
+      "archive_unpacked_file_bytes": 55332443,
+      "archive_files": 282
+    },
+    {
+      "id": "shotcraft",
+      "repository": "https://github.com/Vincentwei1021/video-shotcraft",
+      "commit": "075b548c2405a07b77129eb448b0b504fc60dea3",
+      "download_url": "https://codeload.github.com/Vincentwei1021/video-shotcraft/tar.gz/075b548c2405a07b77129eb448b0b504fc60dea3",
+      "archive_bytes": 48323391,
+      "archive_sha256": "9ad04457329ef312270ac5627e98da6615e0e56db26763f10063e004ae7f854a",
+      "archive_unpacked_file_bytes": 54657680,
+      "archive_files": 1225
+    },
+    {
+      "id": "talkcraft",
+      "repository": "https://github.com/Vincentwei1021/video-talkcraft",
+      "commit": "75e266f6a9f2bfd3387f836962cfcd48efde317f",
+      "download_url": "https://codeload.github.com/Vincentwei1021/video-talkcraft/tar.gz/75e266f6a9f2bfd3387f836962cfcd48efde317f",
+      "archive_bytes": 28728772,
+      "archive_sha256": "0d2e17435727c302868feedea421ec6f5be95ff528d7b48ab608a9131a526e87",
+      "archive_unpacked_file_bytes": 36522008,
+      "archive_files": 927
+    },
+    {
+      "id": "vox-director",
+      "repository": "https://github.com/Alisa0808/vox-director",
+      "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "download_url": "https://codeload.github.com/Alisa0808/vox-director/tar.gz/6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "archive_bytes": 31149955,
+      "archive_sha256": "4fb76378cdbb2b762cd435afee6f59bf7fdfb382ff41f8cb2a3290996d9ac830",
+      "archive_unpacked_file_bytes": 31456257,
+      "archive_files": 52
+    },
+    {
+      "id": "kid-papercraft",
+      "repository": "https://github.com/kaomei/kid-papercraft",
+      "commit": "cacaa13384bf627c1076e74c960b3dbbf30d9e5c",
+      "download_url": "https://codeload.github.com/kaomei/kid-papercraft/tar.gz/cacaa13384bf627c1076e74c960b3dbbf30d9e5c",
+      "archive_bytes": 43349187,
+      "archive_sha256": "18e71ce1fddb78506404db5999fc0bff31fbd39eca713940fd47fa2a824b9be6",
+      "archive_unpacked_file_bytes": 43429915,
+      "archive_files": 13
+    },
+    {
+      "id": "stickman",
+      "repository": "https://github.com/kaomei/stickman-video-director",
+      "commit": "f59453689af24255aa5989151fc9ab83f4d6357c",
+      "download_url": "https://codeload.github.com/kaomei/stickman-video-director/tar.gz/f59453689af24255aa5989151fc9ab83f4d6357c",
+      "archive_bytes": 787760933,
+      "archive_sha256": "d1cbe83fdd3ec7c6001b5d7356ea2f3e1f01a8003366776e5160007d3fc4398c",
+      "archive_unpacked_file_bytes": 837389085,
+      "archive_files": 2070
+    },
+    {
+      "id": "sweety",
+      "repository": "https://github.com/threerocks/sweety-handdraw-video",
+      "commit": "0d0187c93db8fab0cc772d39da6c4ab8d845646c",
+      "download_url": "https://codeload.github.com/threerocks/sweety-handdraw-video/tar.gz/0d0187c93db8fab0cc772d39da6c4ab8d845646c",
+      "archive_bytes": 57311966,
+      "archive_sha256": "6012da61ceb4542a65cd048a644549e788d1a862b6096006b44d7c42f0ef29c9",
+      "archive_unpacked_file_bytes": 68067384,
+      "archive_files": 945
+    },
+    {
+      "id": "simon-skills",
+      "repository": "https://github.com/trustfuture/simon-skills",
+      "commit": "cc2b45da836db0fa78b77357f96faafcaad19c16",
+      "download_url": "https://codeload.github.com/trustfuture/simon-skills/tar.gz/cc2b45da836db0fa78b77357f96faafcaad19c16",
+      "archive_bytes": 28930817,
+      "archive_sha256": "47865ad9a50c110eb6377888b437f05aaad21462d72c1d47fa56ab3631e33c2d",
+      "archive_unpacked_file_bytes": 36989837,
+      "archive_files": 85
+    },
+    {
+      "id": "hypit",
+      "repository": "https://github.com/hypit-ai/hypit",
+      "commit": "9a6f688c39829857d50dc596fa1218565585a9da",
+      "download_url": "https://codeload.github.com/hypit-ai/hypit/tar.gz/9a6f688c39829857d50dc596fa1218565585a9da",
+      "archive_bytes": 14398046,
+      "archive_sha256": "d4f45b0b4f876cf9079a17d292223f9a198f5bb950933d8743e0b06a31c1bbe6",
+      "archive_unpacked_file_bytes": 25172796,
+      "archive_files": 1721
+    }
+  ],
+  "archive_bytes": 1194477357,
+  "unpacked_bytes": 1325484127
+}

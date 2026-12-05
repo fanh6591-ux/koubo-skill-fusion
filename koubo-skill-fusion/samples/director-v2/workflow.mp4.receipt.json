@@ -1,0 +1,53 @@
+{
+  "engine": "anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "meta": {
+    "title": "让任务变成可执行的流程",
+    "W": 1000,
+    "H": 900,
+    "fps": 30,
+    "bpm": 60,
+    "durationFrames": 360,
+    "placeholders": [],
+    "hasAudio": false,
+    "shots": [
+      {
+        "id": "ink-drawing",
+        "start": 0,
+        "end": 360
+      }
+    ]
+  },
+  "sha256": "40ff7b2a197d19d29bf88bb4511e09e5e44142f9b9f1a7f4c3ef5f9e9ffb1126",
+  "proofs": [
+    {
+      "frame": 0,
+      "path": "/root/koubo-v2/benchmark/generic/workflow-frames/0.png",
+      "sha256": "5a1bcb335c95c37f7b219f2cb927555c65e731cc1442e90e593da0e889f951c5"
+    },
+    {
+      "frame": 72,
+      "path": "/root/koubo-v2/benchmark/generic/workflow-frames/72.png",
+      "sha256": "26ad5848e796993073f54039e0e7206973379ad59a1e40a9cf983fdb7f0c28cc"
+    },
+    {
+      "frame": 180,
+      "path": "/root/koubo-v2/benchmark/generic/workflow-frames/180.png",
+      "sha256": "0ddbe282e57dc2235a83ba4b9c3be5842c5028c351e2255c692582655c2e9355"
+    },
+    {
+      "frame": 288,
+      "path": "/root/koubo-v2/benchmark/generic/workflow-frames/288.png",
+      "sha256": "e1d04709ac2d11d4edd7c80ae4d0c4be315d052d0d8c0962e4cbb31927f095a3"
+    },
+    {
+      "frame": 359,
+      "path": "/root/koubo-v2/benchmark/generic/workflow-frames/359.png",
+      "sha256": "f4bef6faa7ffd25d4941cb3d88ad84d2115eb8c9600a666e27dac83208a612a2"
+    }
+  ],
+  "deterministic": true,
+  "unique_frame_hashes": 261,
+  "on_twos": null,
+  "visual_review": "pending"
+}

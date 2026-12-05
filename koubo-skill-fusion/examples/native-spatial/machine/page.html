@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"/><title>齿轮减速 · Machine 原生样例</title>
+<script type="importmap">{"imports":{"three":"../../runtime/machine/node_modules/three/build/three.module.js","three/addons/":"../../runtime/machine/node_modules/three/examples/jsm/"}}</script></head><body>
+<!-- lab-kit:start --><script type="module" src="../../runtime/machine/kit/lab-kit.js"></script><!-- lab-kit:end -->
+<script type="module">
+const {THREE,Lab,MAT,GEO}=window.LabKit;
+const lab=new Lab({prompt:'一对齿轮，为什么能减速？',title:'齿数翻倍',sub:'转速减半',size:.9,no:1,theme:'paper',pills:['运动学示意','非实测'],view:{az:8,el:13,dist:3.15,target:[0,.54,0],frameX:0}});
+// Software preview settings; native renderer/geometry/film API remain in use.
+lab.key.shadow.mapSize.set(512,512);lab.key.shadow.blurSamples=4;lab.ao.enabled=false;lab.bloom.enabled=false;
+const foot=lab.mesh(GEO.rbox(.9,.04,.30),MAT.steel(),{pos:[0,.02,0],name:'底座'});
+const input=lab.mesh(GEO.gear({teeth:12,module:.02,width:.045,bore:.02}),MAT.paint({color:'#d16e2f'}),{pos:[-.18,.34,0],name:'输入轮12齿'});
+const output=lab.mesh(GEO.gear({teeth:24,module:.02,width:.045,bore:.025}),MAT.steel(),{pos:[.18,.34,0],name:'输出轮24齿'});
+for (const x of [-.18,.18]) {
+ lab.mesh(GEO.rbox(.065,.29,.075),MAT.steel(),{pos:[x,.17,-.07],name:'轴支架'});
+ lab.mesh(GEO.disc(.018,.13),MAT.brass(),{pos:[x,.34,0],rot:[Math.PI/2,0,0],name:'轴'});
+}
+for (const [g,r] of [[input,.075],[output,.16]]) {
+ const marker=new THREE.Mesh(new THREE.SphereGeometry(.012,12,8),new THREE.MeshBasicMaterial({color:'#fff4d8'}));marker.position.set(r,0,.025);g.add(marker);
+}
+lab.hero({label:'输出转速',unit:'rpm',max:60});
+lab.onTick((dt,l)=>{const t=l.time;input.rotation.z=t*Math.PI*2;output.rotation.z=-t*Math.PI+Math.PI/24;lab.setHero(30,{state:'理想齿轮比',sub:'输入 60 rpm × 12 ÷ 24 = 30 rpm'});});
+lab.how('仅展示无滑动理想齿轮的运动学关系。齿形是示意几何，不做强度、摩擦或效率预测。',['n₂ = n₁ × z₁ / z₂']);
+lab.film('main',{len:4,shots:[{t:0,az:8,el:13,dist:3.15,target:[0,.54,0],frameX:0},{t:4,az:16,el:18,dist:3.15,target:[0,.54,0],frameX:0}],events:[{t:0,beat:['01','12 齿带动 24 齿','方向相反']},{t:2,beat:['02','齿数增加一倍','转速降低一半']} ]});
+const css=document.createElement('style');css.textContent=`:root{--sans:'Noto Sans CJK SC',sans-serif;--serif:'Noto Serif CJK SC',serif;--mono:'Noto Sans CJK SC',sans-serif}.lab-side{top:70px!important;bottom:auto!important;left:24px!important;right:auto!important;width:230px!important;transform:none!important}.lab-title{font-size:27px;line-height:1.2}.lab-title i{font-size:19px}.lab-no{font-size:10px;margin-bottom:8px}.lab-metric{margin-top:14px}.lab-big{font-size:42px}.lab-sub{font-size:12px;line-height:1.5}.lab-beat{left:24px;right:24px;bottom:40px;font-size:18px}.lab-prompt{left:24px;right:24px;font-size:13px;top:22px}.lab-pills{display:none}.lab-scale,.lab-modes,.lab-ctls{display:none}.lab-bar{max-width:180px}.lab-beat>div>span{display:block;font-size:14px;margin-top:4px}`;document.head.appendChild(css);
+const note=document.createElement('div');note.textContent='理想运动学示意 · 非实测 · 不含摩擦与载荷';note.style.cssText='position:fixed;left:24px;bottom:10px;font:11px Noto Sans CJK SC,sans-serif;color:#6d6b66;z-index:20';document.body.appendChild(note);
+lab.start();
+</script></body></html>

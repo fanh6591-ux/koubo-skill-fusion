@@ -1,0 +1,28 @@
+{
+  "schema": "isaac-motion-export-jobs/1",
+  "story_id": "skill-install-paper",
+  "audio": "none",
+  "jobs": [
+    {
+      "scene_id": "paper-unpack",
+      "selector": "[data-paper-scene][data-scene-id=\"paper-unpack\"]",
+      "duration_ms": 10500,
+      "fps": 30,
+      "out": "paper-unpack.mp4"
+    },
+    {
+      "scene_id": "paper-transfer",
+      "selector": "[data-paper-scene][data-scene-id=\"paper-transfer\"]",
+      "duration_ms": 10500,
+      "fps": 30,
+      "out": "paper-transfer.mp4"
+    },
+    {
+      "scene_id": "paper-verify",
+      "selector": "[data-paper-scene][data-scene-id=\"paper-verify\"]",
+      "duration_ms": 10500,
+      "fps": 30,
+      "out": "paper-verify.mp4"
+    }
+  ]
+}

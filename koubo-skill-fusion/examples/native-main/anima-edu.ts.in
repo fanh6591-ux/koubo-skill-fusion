@@ -1,0 +1,5 @@
+import {Scene,Circle,Rectangle,Arrow,Text,Color} from '__NATIVE_SOURCE__/src/index.ts';
+export class Koubo extends Scene {constructor(){super({width:720,height:480,frameRate:30});
+const title=new Text('从理解到实践','/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc',{fontSize:.55}).pos(0,2); this.play(title.fadeIn(.5));
+const a=new Circle(.7).pos(-2,0); const b=new Rectangle(1.4,1.4).pos(2,0); const link=new Arrow(-1.1,0,1.1,0);
+this.play(a.fadeIn(.5),b.fadeIn(.5)); this.play(link.fadeIn(.6)); this.play(a.moveTo(0,1,1)); this.wait(1.4);}}

@@ -1,0 +1,4 @@
+import React from "react"; import {registerRoot,Composition,AbsoluteFill,useCurrentFrame,interpolate} from "remotion";
+import Native from "__NATIVE_SOURCE__/template/cards/title-demote-to-label.tsx";
+const Scene=()=> <Native title="把知识用起来" items={["先理解它在解决什么问题","亲手做一次，找到卡点","把经验整理成自己的方法"]}/>;
+registerRoot(()=> <Composition id="Koubo" component={Scene} durationInFrames={189} fps={30} width={960} height={540}/>);

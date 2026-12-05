@@ -1,0 +1,83 @@
+{
+  "version": "4.0.0",
+  "date": "2026-11-25",
+  "source_pins": "16 unchanged from3.0.1; verified in main/QA caches",
+  "real_routes": [
+    "text -> native SeeCode flowchart + original paper feedback HTML",
+    "script -> Simon upstream Edge-TTS -> measured animation MP4/SRT",
+    "self-produced original video -> timestamp frames + Whisper small Chinese transcript -> host-agent understanding -> HTML"
+  ],
+  "media": {
+    "sha256": "bef4500ac079832f259ade026d518dcc1b727b56876e4045002f3e85edc46fd9",
+    "frames": 218,
+    "fps": 15,
+    "duration_s": 14.533332999999999,
+    "dimensions": [
+      720,
+      900
+    ],
+    "audio": "Simon Edge-TTS zh-CN-YunxiNeural -> AAC",
+    "capture_checks": [
+      {
+        "rewind_equal": true,
+        "midpoint_repeat_equal": true,
+        "loop_boundary_equal": true,
+        "export_replay_equal": true,
+        "full_decode": true,
+        "browser_errors": 0,
+        "external_requests": 0
+      },
+      {
+        "rewind_equal": true,
+        "midpoint_repeat_equal": true,
+        "loop_boundary_equal": true,
+        "export_replay_equal": true,
+        "full_decode": true,
+        "browser_errors": 0,
+        "external_requests": 0
+      }
+    ],
+    "full_decode": true,
+    "visual_review": "actual native diagram/paper keyframes and final poses, mobile320/390/1440",
+    "listening_review": false
+  },
+  "mixed_native_frame_rates": {
+    "input": [
+      30,
+      15
+    ],
+    "output": 15,
+    "time_base": "1/90000",
+    "frames": 218,
+    "full_decode": true,
+    "scope": "Real 30fps+15fps generated-clip normalization, supplied actual Simon audio, concat/decode. Direct build_video mux test, not a native-receipt authentication test."
+  },
+  "tests": {
+    "legacy_plus_initial_unified": {
+      "total": 59,
+      "passed": 58,
+      "skipped": 1,
+      "skip_reason": "Pillow unavailable in test venv"
+    },
+    "final_unified_guards": {
+      "total": 22,
+      "passed": 22
+    }
+  },
+  "limitations": [
+    "Scene-level narration timing and SRT; no per-word synchronization",
+    "Three SeeCode graph adapter types; only flowchart visual sample executed in4.0",
+    "No full continuous video playback or auditory approval claimed",
+    "Other16 native evidence inherited from3.0; this release does not rerender all16",
+    "Anidoodle html entry registered from actual source, not rendered in4.0"
+  ],
+  "sample_files": {
+    "samples/unified/animation.mp4": "bef4500ac079832f259ade026d518dcc1b727b56876e4045002f3e85edc46fd9",
+    "samples/unified/captions.srt": "296c0a5a20a9abadb0da24617aacd891da1c4b9b22ae9bf082280ac5c9fa8ac1",
+    "samples/unified/html/index.html": "8459815c938c0154ad54eebee35276d989fe30228a75c41778e152d19ee82f3a",
+    "samples/unified/html/motion.css": "9f185712ebff6e6ea35f1cf221a1f271c50923ec346aa98f5ae2862b0310f64c",
+    "samples/unified/html/motion.js": "2338b74c2f57162fab3ebd1b2204065f3353416f62ae5a2c905920804f7a8417",
+    "samples/unified/html/manifest.json": "8ab68195b154e951a6d9ec4d600972eb8e01d9ba48e7b7d4f0533613c40c5764",
+    "samples/unified/html/article.fragment.html": "0aa06ba7841998080ab41e96753f561ab7ac3c8e06b5a0fc0c2dd7188c1c5503"
+  }
+}

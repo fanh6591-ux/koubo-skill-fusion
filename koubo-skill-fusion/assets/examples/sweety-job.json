@@ -1,0 +1,337 @@
+{
+ "version": 1,
+ "runtime_fixture": true,
+ "title": "why not：否决噪音的那一问",
+ "canvas": {
+  "width": 1080,
+  "height": 1440,
+  "fps": 30
+ },
+ "cover": {
+  "source": "inputs/cover.png",
+  "seconds": 1.0
+ },
+ "hand": {
+  "preset": "pen-only"
+ },
+ "audio": {
+  "trim_silence": false
+ },
+ "captions": {
+  "font_size": 40,
+  "bottom_margin": 46
+ },
+ "pages": [
+  {
+   "beats": [
+    {
+     "id": "all",
+     "text": "但是我们一定要，我们接下来的拆解，所有的场景。",
+     "audio": "inputs/beat-0.wav",
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/cards.png",
+       "x": 90,
+       "y": 60,
+       "width": 900,
+       "height": 230,
+       "weight": 6,
+       "parts": [
+        {
+         "id": "factory",
+         "box": [
+          0,
+          0,
+          0.3,
+          1
+         ]
+        },
+        {
+         "id": "box",
+         "box": [
+          0.37,
+          0,
+          0.62,
+          1
+         ]
+        },
+        {
+         "id": "folder",
+         "box": [
+          0.69,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "speed": 1.4
+       }
+      },
+      {
+       "type": "text",
+       "text": "场景",
+       "x": 150,
+       "y": 300,
+       "size": 46,
+       "weight": 1.2
+      }
+     ],
+     "caption_cues": [
+      {
+       "text": "但是我们一定要，",
+       "start": 0.0,
+       "end": 1.89
+      },
+      {
+       "text": "我们接下来的拆解，",
+       "start": 2.47,
+       "end": 5.04
+      },
+      {
+       "text": "所有的场景。",
+       "start": 5.04,
+       "end": 6.68
+      }
+     ]
+    },
+    {
+     "id": "ask",
+     "text": "所有的产品以及所有的项目，我都会去问一个问题，why not，如果我哪天我不问why not。",
+     "audio": "inputs/beat-1.wav",
+     "actions": [
+      {
+       "type": "text",
+       "text": "产品",
+       "x": 455,
+       "y": 300,
+       "size": 46,
+       "weight": 1.2
+      },
+      {
+       "type": "text",
+       "text": "项目",
+       "x": 770,
+       "y": 300,
+       "size": 46,
+       "weight": 1.2
+      },
+      {
+       "type": "text",
+       "text": "Why not？",
+       "x": 270,
+       "y": 395,
+       "size": 128,
+       "color": "#2a2622",
+       "weight": 1.2
+      },
+      {
+       "type": "marker",
+       "style": "circle",
+       "x": 230,
+       "y": 375,
+       "width": 640,
+       "height": 175,
+       "color": "#e8604c",
+       "line_width": 8
+      }
+     ],
+     "caption_cues": [
+      {
+       "text": "所有的产品以及所有的项目，",
+       "start": 0.12,
+       "end": 1.84
+      },
+      {
+       "text": "我都会去问一个问题，why not，",
+       "start": 1.84,
+       "end": 2.95
+      },
+      {
+       "text": "如果我哪天我不问why not。",
+       "start": 6.16,
+       "end": 8.07
+      }
+     ]
+    },
+    {
+     "id": "sieve",
+     "text": "就说明我死了，why not，这是AI时代最核心的一个东西，因为这个东西其实它，可以帮你否决掉很多的噪音，它可以让你知道很多东西是不值得做的。",
+     "audio": "inputs/beat-2.wav",
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/sieve.png",
+       "x": 270,
+       "y": 640,
+       "width": 540,
+       "height": 369,
+       "weight": 6,
+       "parts": [
+        {
+         "id": "ideas",
+         "box": [
+          0,
+          0,
+          1,
+          0.3
+         ]
+        },
+        {
+         "id": "bowl",
+         "box": [
+          0,
+          0.25,
+          1,
+          0.82
+         ]
+        },
+        {
+         "id": "passed",
+         "box": [
+          0.3,
+          0.8,
+          0.7,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "否决噪音",
+       "x": 70,
+       "y": 760,
+       "size": 44,
+       "color": "#e8604c",
+       "weight": 1.2
+      }
+     ],
+     "caption_cues": [
+      {
+       "text": "就说明我死了，why not，",
+       "start": 0.36,
+       "end": 1.4
+      },
+      {
+       "text": "这是AI时代最核心的一个东西，",
+       "start": 1.4,
+       "end": 2.88
+      },
+      {
+       "text": "因为这个东西其实它，",
+       "start": 3.75,
+       "end": 5.04
+      },
+      {
+       "text": "可以帮你否决掉很多的噪音，",
+       "start": 5.32,
+       "end": 6.98
+      },
+      {
+       "text": "它可以让你知道很多东西是不值得做的。",
+       "start": 7.19,
+       "end": 9.2
+      }
+     ]
+    },
+    {
+     "id": "fail",
+     "text": "如果说why not这个问题他回答不上来，那说明他这个东西要么是不赚钱，要么是他是假的。",
+     "audio": "inputs/beat-3.wav",
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/wallet.png",
+       "x": 80,
+       "y": 1015,
+       "width": 260,
+       "height": 187,
+       "weight": 6,
+       "parts": [
+        {
+         "id": "wallet",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "speed": 2.6
+       }
+      },
+      {
+       "type": "text",
+       "text": "不赚钱",
+       "x": 115,
+       "y": 1210,
+       "size": 48,
+       "color": "#e8604c",
+       "drawing": {
+        "speed": 2.2
+       },
+       "weight": 1.2
+      },
+      {
+       "type": "illustration",
+       "source": "inputs/facade.png",
+       "x": 690,
+       "y": 1000,
+       "width": 280,
+       "height": 202,
+       "weight": 6,
+       "parts": [
+        {
+         "id": "facade",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "speed": 2.6
+       }
+      },
+      {
+       "type": "text",
+       "text": "是假的",
+       "x": 755,
+       "y": 1210,
+       "size": 48,
+       "color": "#e8604c",
+       "drawing": {
+        "speed": 2.2
+       },
+       "weight": 1.2
+      }
+     ],
+     "caption_cues": [
+      {
+       "text": "如果说why not这个问题他回答不上来，",
+       "start": 0.43,
+       "end": 2.45
+      },
+      {
+       "text": "那说明他这个东西要么是不赚钱，",
+       "start": 3.04,
+       "end": 4.31
+      },
+      {
+       "text": "要么是他是假的。",
+       "start": 4.74,
+       "end": 5.85
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

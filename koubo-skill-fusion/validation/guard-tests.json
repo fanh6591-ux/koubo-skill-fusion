@@ -1,0 +1,42 @@
+[
+  {
+    "case": "complete 16 verifies",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "case": "offline cached install no network",
+    "pass": true,
+    "detail": 0.557
+  },
+  {
+    "case": "missing one blocks before video dispatch",
+    "pass": true,
+    "detail": "FAIL: FULL16 NOT READY. Video processing blocked.\nkid-papercraft: checkout missing\n"
+  },
+  {
+    "case": "changed tracked file rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "case": "offline refuses changed source",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "case": "user change preserved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "case": "deleted skill file rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "case": "restored sources still complete",
+    "pass": true,
+    "detail": ""
+  }
+]

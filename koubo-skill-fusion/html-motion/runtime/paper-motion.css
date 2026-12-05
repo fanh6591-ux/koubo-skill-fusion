@@ -1,0 +1,15 @@
+/* Isaac native paper scenes. All rules are scoped to the reviewed article. */
+.isaac-lesson[data-isaac-lesson] .paper-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:24px 0 32px}
+.isaac-lesson[data-isaac-lesson] .paper-copy{min-width:0}
+.isaac-lesson[data-isaac-lesson] .paper-copy p:first-child{margin-top:0}
+.isaac-lesson[data-isaac-lesson] .paper-copy p:last-child{margin-bottom:0}
+.isaac-lesson[data-isaac-lesson] .paper-scene{position:relative;min-width:0;margin:0;padding:0;border:0;background:transparent;isolation:isolate}
+.isaac-lesson[data-isaac-lesson] .paper-scene svg{display:block;width:100%;height:auto;overflow:visible;font-family:system-ui,-apple-system,"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif}
+.isaac-lesson[data-isaac-lesson] .paper-scene figcaption{color:#a6a6a6;font-size:13px;line-height:1.7;text-align:center;margin:8px 0 0;letter-spacing:.05em}
+.isaac-lesson[data-isaac-lesson] .paper-scene .paper-lines{stroke:#666;stroke-width:2;stroke-linecap:round;fill:none}
+.isaac-lesson[data-isaac-lesson] .paper-scene .paper-ink{fill:#202020}
+.isaac-lesson[data-isaac-lesson] .paper-scene .paper-guide{fill:none;stroke:#666;stroke-width:1.5;stroke-dasharray:3 8;stroke-linecap:round}
+@media(max-width:680px){.isaac-lesson[data-isaac-lesson] .paper-pair{grid-template-columns:minmax(0,1fr);gap:10px;margin:20px 0 28px}.isaac-lesson[data-isaac-lesson] .paper-scene{width:100%;max-width:430px;justify-self:center}.isaac-lesson[data-isaac-lesson] .paper-scene figcaption{font-size:12px}}
+.isaac-lesson[data-isaac-lesson] .paper-scene .paper-toggle{display:none!important}
+.isaac-lesson[data-isaac-lesson] .paper-pair.paper-pair-wide{grid-template-columns:minmax(0,1fr);gap:16px}
+.isaac-lesson[data-isaac-lesson] .paper-pair-wide .paper-scene{width:100%;max-width:640px;justify-self:center}

@@ -1,0 +1,70 @@
+{
+  "agent": "AQDJgX",
+  "date": "2026-11-24",
+  "complete": true,
+  "readme": "README.md",
+  "adapter": "adapters/native_record.py",
+  "prepare": "adapters/prepare.py",
+  "runtime_source_policy": "isolated pinned clones; original cache clean; upstream source/runtime not distributed in Skill",
+  "default_existing_output": "refuse; --overwrite required",
+  "engines": {
+    "machine": {
+      "status": "native_video_ready",
+      "pin": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+      "artifact": "artifacts/machine.mp4",
+      "evidence": "artifacts/machine.mp4.json",
+      "bytes": 1161481,
+      "sha256": "c43bd6602e563b7df95a3bbd723f7c6f8975d1e736ac6867d2a5c16cdb68295c",
+      "native_wall_seconds": 109.949,
+      "visual_review": "agent reviewed actual PNG; passed; no user approval claimed",
+      "dimensions": [
+        480,
+        640
+      ],
+      "frames": 60,
+      "fps": "15/1",
+      "duration_seconds": 4.0,
+      "full_decode": "passed",
+      "peak_scope": "systemd cgroup peak of final Machine capture + verification",
+      "peak_cgroup_memory_bytes": 588341248
+    },
+    "teardown": {
+      "status": "native_video_ready",
+      "pin": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+      "artifact": "artifacts/teardown.mp4",
+      "evidence": "artifacts/teardown.mp4.json",
+      "bytes": 107206,
+      "sha256": "e8532bd4b82d2db97bee6050e3a7d0b0ab333abbcfc8f07060b6182204994dd6",
+      "native_wall_seconds": 23.581,
+      "visual_review": "agent reviewed actual PNG; passed; no user approval claimed",
+      "dimensions": [
+        480,
+        640
+      ],
+      "frames": 60,
+      "fps": "15/1",
+      "duration_seconds": 4.0,
+      "full_decode": "passed",
+      "sequence_peak_bytes": 580980736,
+      "peak_scope": "final Teardown measured within three-engine sequence; sequence peak is not per-engine",
+      "peak_cgroup_memory_bytes": null
+    },
+    "anatomy": {
+      "status": "native_static_ready",
+      "pin": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "artifact": "artifacts/anatomy.png",
+      "evidence": "artifacts/anatomy.png.json",
+      "bytes": 55930,
+      "sha256": "555f8c7cd70ce19d918703984368e0126db260ee8d78e5980eef237813eb1053",
+      "native_wall_seconds": 1.473,
+      "visual_review": "agent reviewed actual PNG; passed; no user approval claimed",
+      "dimensions": [
+        612,
+        660
+      ],
+      "video_verified": false,
+      "peak_scope": "systemd cgroup peak incl native Chromium and capture wrapper",
+      "peak_cgroup_memory_bytes": 259981312
+    }
+  }
+}

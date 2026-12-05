@@ -1,0 +1,102 @@
+{
+  "vox": {
+    "sha256": "eb55ef26b29403492ffa292496c3e3e353bc1b181c351e8546475542ee49f541",
+    "bytes": 213893,
+    "width": 960,
+    "height": 540,
+    "duration": 4.64,
+    "frames": 116,
+    "checks": {
+      "h264_aac": true,
+      "25fps": true,
+      "duration": true,
+      "frames": true,
+      "full_decode": true,
+      "voice_present_same_timing": true,
+      "non_silent": true
+    },
+    "audio_source_sha256": "947cd64d8fa4143da56080caf9debc19ab9792097d903dfa0a294b057066a1cd",
+    "decoded_audio_correlation": 0.9999770600340265,
+    "decoded_audio_gain": 0.9989761114120483,
+    "voice_start_seconds": 0,
+    "measured_audio_offset_samples": 0,
+    "expected_from_video_pts_samples": 0,
+    "reference_kind": "declared original-voice input",
+    "limits": "Codec re-encoding and declared input processing; these checks do not assert a hearing review."
+  },
+  "stickman": {
+    "sha256": "9809394e7f76ffe50dbd7fb08f52ff5e83de83d306efb1c7b64fb244a175f5e1",
+    "bytes": 209510,
+    "width": 960,
+    "height": 540,
+    "duration": 4.64,
+    "frames": 116,
+    "checks": {
+      "h264_aac": true,
+      "25fps": true,
+      "duration": true,
+      "frames": true,
+      "full_decode": true,
+      "voice_present_same_timing": true,
+      "non_silent": true
+    },
+    "audio_source_sha256": "947cd64d8fa4143da56080caf9debc19ab9792097d903dfa0a294b057066a1cd",
+    "decoded_audio_correlation": 0.9999770600340265,
+    "decoded_audio_gain": 0.9989761114120483,
+    "voice_start_seconds": 0,
+    "measured_audio_offset_samples": 0,
+    "expected_from_video_pts_samples": 0,
+    "reference_kind": "declared original-voice input",
+    "limits": "Codec re-encoding and declared input processing; these checks do not assert a hearing review."
+  },
+  "simon": {
+    "sha256": "330227dadae540df80e397a408de006454866d3d665176a8d33770a68cd2fba9",
+    "bytes": 244084,
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.64,
+    "frames": 116,
+    "checks": {
+      "h264_aac": true,
+      "25fps": true,
+      "duration": true,
+      "frames": true,
+      "full_decode": true,
+      "voice_present_same_timing": true,
+      "non_silent": true
+    },
+    "audio_source_sha256": "947cd64d8fa4143da56080caf9debc19ab9792097d903dfa0a294b057066a1cd",
+    "decoded_audio_correlation": 0.9998098967734163,
+    "decoded_audio_gain": 0.9967909455299377,
+    "voice_start_seconds": 0,
+    "measured_audio_offset_samples": 1024,
+    "expected_from_video_pts_samples": 1009,
+    "reference_kind": "declared original-voice input",
+    "limits": "Codec re-encoding and declared input processing; these checks do not assert a hearing review."
+  },
+  "sweety": {
+    "sha256": "bea28833da5f07b2839e24703785530e566bd26db4963d1fa34ba3bb5191db87",
+    "bytes": 212994,
+    "width": 960,
+    "height": 540,
+    "duration": 5.6,
+    "frames": 140,
+    "checks": {
+      "h264_aac": true,
+      "25fps": true,
+      "duration": true,
+      "frames": true,
+      "full_decode": true,
+      "voice_present_same_timing": true,
+      "non_silent": true
+    },
+    "audio_source_sha256": "d9fe459f5e02334251346509a6adcdba66f202c6d45862c4da31bcc3b841f5b4",
+    "decoded_audio_correlation": 0.9996798222420334,
+    "decoded_audio_gain": 0.9950299859046936,
+    "voice_start_seconds": 0.5,
+    "measured_audio_offset_samples": 0,
+    "expected_from_video_pts_samples": 0,
+    "reference_kind": "upstream highpass/loudnorm mix",
+    "limits": "Codec re-encoding and declared input processing; these checks do not assert a hearing review."
+  }
+}

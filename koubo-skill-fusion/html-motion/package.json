@@ -1,0 +1,13 @@
+{
+  "name": "isaac-motion-story-bridge",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Validated scene manifests and deterministic DOM/SVG to MP4 export",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "koubo.audit.effect-contract.proposal.v1",
+  "status": "EXAMPLE_ONLY_NOT_RENDERED_NOT_APPROVED",
+  "scene_id": "paper-filter",
+  "source_span_seconds": [36.7, 48.7],
+  "timeline": {"fps": 30, "duration_frames": 360, "coordinate_space": "scene_local_frames"},
+  "implementation": {
+    "backend_id": "anidoodle",
+    "backend_commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "template_id": "koubo-original-paper",
+    "inspiration_only": ["kid-papercraft"],
+    "upstream_adapter_test_status": "not_run_in_this_audit",
+    "external_services": [],
+    "license_review": "backend Apache-2.0 + NOTICE; template and assets separately recorded"
+  },
+  "cognitive_contract": {
+    "task": "理解三万篇资料经过条件筛选后保留三千篇",
+    "primary_focus_id": "retained-paper-stack",
+    "visible_change": {"kind":"process","from":"杂乱资料堆","to":"被保留与被淘汰资料分离"},
+    "mechanism": {"input":"待评估文章","process":"按有效性与相关性逐批移除","output":"保留的文章集合"},
+    "claim_source": {"type":"speaker_self_report","source_span_seconds":[36.7,48.7],"independent_verification":"not_performed"}
+  },
+  "required_visible_features": ["paper_texture","stable_cut_or_torn_edges","layered_shadows","on_twos_object_motion","semantic_filtering_action"],
+  "evidence": {
+    "output_video_sha256": null,
+    "source_assets_sha256": [],
+    "render_parameters_sha256": null,
+    "sample_frames": [],
+    "motion_window": null,
+    "final_composite_sha256": null
+  },
+  "review": {
+    "reviewer": null,
+    "review_key": null,
+    "media_checks": "not_run",
+    "paper_texture": "not_reviewed",
+    "stable_cut_or_torn_edges": "not_reviewed",
+    "layered_shadows": "not_reviewed",
+    "on_twos_object_motion": "not_reviewed",
+    "semantic_filtering_action": "not_reviewed",
+    "caption_safe_area": "not_reviewed",
+    "normal_speed_playback": "not_done",
+    "listening": "not_done",
+    "release_ready": false
+  },
+  "invalidation_rule": "Changing video, scene contract, source assets, timing, font/layout or output parameters invalidates matching evidence; unreviewed/failed required features block final delivery.",
+  "identity_rule": "A custom template using anidoodle does not establish kid-papercraft or upstream stickman native execution."
+}

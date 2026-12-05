@@ -1,0 +1,47 @@
+{
+  "version": "3.0.0",
+  "draft": false,
+  "file": "/root/koubo-full16/e2e/preview.mp4",
+  "sha256": "715a0ed3b80037a0f22c7fc23d35c0a957c7a5aa8bd1065c5225b4848c9b381f",
+  "duration": 8.0,
+  "frames": 240,
+  "size": [
+    1080,
+    1440
+  ],
+  "audio_decoded_pcm_equal": true,
+  "audio_pcm_sha256": "66408e36677cc039e103220a569fe364f366220241f7d741d8ce956f1e08938d",
+  "full_decode": true,
+  "ear_review": "not performed",
+  "proof_frames": [
+    {
+      "time": 0,
+      "file": "final-00.jpg"
+    },
+    {
+      "time": 0.7666666666666667,
+      "file": "final-01.jpg"
+    },
+    {
+      "time": 0.8,
+      "file": "final-02.jpg"
+    },
+    {
+      "time": 3.3,
+      "file": "final-03.jpg"
+    },
+    {
+      "time": 5.766666666666667,
+      "file": "final-04.jpg"
+    },
+    {
+      "time": 5.8,
+      "file": "final-05.jpg"
+    },
+    {
+      "time": 7.9,
+      "file": "final-06.jpg"
+    }
+  ],
+  "final_visual_review": "n9Tnux viewed all seven supplied boundary/first/mid/last frames; face/picture-in-picture/caption zones separated; no stale insert after cut; no full playback/listening claim."
+}
